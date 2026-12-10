@@ -1,2 +1,5 @@
 .env
-.venv/data/chroma/__pycache__
+.env.test
+.venv/
+data/chroma/
+__pycache__/
