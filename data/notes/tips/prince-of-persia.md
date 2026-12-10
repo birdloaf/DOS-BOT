@@ -1,0 +1,10 @@
+- **Use Careful Step (`Shift + Left/Right`)** near every ledge, loose floor tile, and spike trap—walking carefully prevents you from running off cliffs and triggers loose tiles safely without falling.
+- **Hang from Ledges (`Down Arrow` while facing away from edge):** Always drop down by hanging first rather than jumping blindly into lower screens; hanging reduces fall height by 1 full story!
+- **Survive 2-Story Drops:** A 1-story drop causes zero damage; a 2-story drop costs 1 health bar (safe if you have 2+ HP); a 3-story drop is fatal unless you grab a ledge mid-fall (`Hold Shift`).
+- **Sword Combat Rhythm:** Never mash attack blindly—wait for the guard to step forward and swing, press `Up Arrow` to **Parry**, and immediately press `Shift` to **Counter-Riposte**!
+- **Run-Jump Gap Calculation:** Stand exactly **2 floor tiles back** from a pit edge, run (`Left/Right`), and press `Up Arrow` right at the ledge to clear maximum 3-tile gaps cleanly.
+- **Red vs. Blue Potions:** Small red potions restore **1 HP**; large tall red jars add **+1 permanent Max HP** and fully heal you; small blue potions deal **1 damage** (avoid!).
+- **Green Potions:** Grant **Feather-Fall** (float safely down tall shafts) or **Invert Screen** (drink a second green potion to flip the screen right-side up again).
+- **Level 8 Mouse Trick:** After hitting the switch that locks the exit gate too far away to reach, wait patiently for ~15 seconds—the friendly white mouse will scurry out and press the switch for you!
+- **Level 12 Shadow Merge:** When confronting your dark Shadow on Level 12, **holster your sword (`Down Arrow`)** and walk directly into him to merge back together safely—fighting him kills you both!
+- **Save Only on Level 3+ (`Ctrl + G`):** You have a strict **60-minute real-time countdown**, so reload (`Ctrl + L`) whenever you waste more than 2–3 minutes on a tricky screen.

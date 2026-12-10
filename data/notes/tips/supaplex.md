@@ -1,0 +1,10 @@
+- **Master the `Spacebar + Direction` Snap Move:** Holding `Spacebar` and tapping an Arrow key eats an adjacent Infotron, Base, or Red Disk *without* moving Murphy onto that tile—letting you trigger falling Zonks safely from the side!
+- **Zonk Rolling Physics:** Circular **Zonks** and **Infotrons** roll off rounded walls, other Zonks, and Infotrons, whereas square **Bases** and **Chip Tiles** hold them in place—always check what sits underneath a Zonk before eating beside it!
+- **Scissors & Snik-Snaks Follow Left-Hand Wall Rules:** Enemy **Snik-Snaks** always hug walls to their left, while **Electrons** hug walls to their right—drop a Zonk onto their path to crush them (crushing an Electron spawns **9 bonus Infotrons**!).
+- **Red Disk Time-Bombs:** Hold `Spacebar` for 1 full second to drop a Red Disk, then sprint at least 2 tiles away—its `3x3` explosion destroys Base tiles, Zonks, enemies, and adjacent Yellow/Orange disks.
+- **Chain-React Yellow & Orange Utility Disks:** Pushing an **Orange Disk** off a ledge detonates it on impact; pushing a **Yellow Disk** moves it into position and detonates *all* Yellow Disks simultaneously when you touch a **Yellow Terminal**!
+- **Watch Out for Hidden Bugs (Sparking Base Tiles):** Occasionally a Base tile sparks briefly—eating it awards an extra Infotron, but stay alert around unstable stacks.
+- **Port Direction Arrows:** Colored Ports (`Red`, `Green`, `Blue`, `Yellow`) only allow passage in the arrow's direction; **Cross-Ports** allow movement both horizontally and vertically.
+- **Gravity Ports:** Passing through a green Gravity Port toggles gravity on or off for Murphy (check the bottom status bar indicator before jumping off high ledges!).
+- **Exit Requirement Check:** The orange **Exit** square only opens once the Infotron counter at the bottom-right reaches `000`—never trap the final Infotron in a corner!
+- **Adjust Game Speed (`+` / `-`)** on tricky timing levels involving Electrons or falling Zonk chains so you have crisp frame-by-frame control.

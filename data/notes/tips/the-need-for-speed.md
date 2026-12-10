@@ -1,0 +1,13 @@
+- **Use `Manual Transmission (A / Z)` for Faster Acceleration:** Manual shifting lets you hold gears right up to the redline (`7,000–8,500 RPM`), shaving 2–3 seconds off every lap compared to Automatic!
+- **Brake *Before* Entering Hairpin Corners, Not Mid-Turn:** Trail-braking too hard inside corners causes heavy understeer or spinouts—brake hard in a straight line before turning in, then feather the throttle through the apex.
+- **Learn Each Car's Driving Personality:**
+  - **Lamborghini Diablo VT & Ferrari 512TR:** Highest top speeds (`195+ mph`)—dominate long highway point-to-point stages like *Coastal* and *Alpine*.
+  - **Acura NSX & Porsche 911 Carrera:** Razor-sharp cornering grip—dominant on tight technical circuits like *Autumn Valley* and *Rusty Springs*.
+  - **Dodge Viper RT/10 & Corvette ZR-1:** Massive low-end torque—shift early to prevent wheelspin off the starting line.
+- **Honk Your Horn (`H`) Behind Slow Traffic:** Traffic cars on open-road stages often flash their lights and pull toward the shoulder when you honk behind them!
+- **Draft Behind Opponent Cars on Straightaways:** Tuck closely behind your rival's bumper on long straights to reduce wind drag and slingshot past them right before braking zones.
+- **Watch Out for `Police Radar` Beeps:** When your radar detector chirps rapidly on open-road stages, slow down briefly or pass the cop car cleanly—getting pulled over three times ends your race immediately!
+- **Use the `Bumper` or `Hood` Camera View (`C` Key):** Lower camera angles give a much clearer sense of apex distance and braking markers than the distant Chase camera.
+- **Never Cut Deep Onto Gravel/Grass Shoulders:** Leaving the tarmac drops your speed by `30–40 mph` immediately and triggers violent oversteer when re-entering the road.
+- **Feather the Throttle in `Rally Mode`:** On loose gravel surfaces, tap `Accelerate` smoothly out of turns rather than flooring it so the rear tires maintain bite.
+- **Master `Downshifting` Into Corners:** Dropping down 1–2 gears while braking uses engine braking to stabilize the car and gives instant torque exiting the turn.

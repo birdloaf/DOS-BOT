@@ -1,0 +1,27 @@
+Cheat Codes (Type during gameplay):
+- `DNKROZ` — Toggle God Mode (invincibility)
+- `DNSTUFF` — All weapons, full ammo, all keycards, and full inventory items
+- `DNITEMS` — All keycards, full inventory items (Jetpack, Medkit, Night Vision, Steroids, HoloDuke, Scuba Gear), and full armor
+- `DNWEAPONS` — All weapons and full ammo (no keys/items)
+- `DNCLIP` — Toggle No Clipping mode (walk through walls)
+- `DNSCOTTY<E><LL>` — Warp to Episode `<E>` (1–4) and Level `<LL>` (`01`–`11`), e.g., `DNSCOTTY102`
+- `DNVIEW` — Toggle third-person chase camera (`F7` key equivalent)
+- `DNSHOWMAP` — Reveal entire automap
+- `DNMONSTERS` — Toggle enemy spawning/visibility
+- `DNSKILL<1-4>` — Change difficulty skill level on the fly (`1` Piece of Cake to `4` Damn I'm Good)
+- `DNRATE` — Display real-time frame rate (FPS) counter
+- `DNCOORDS` — Display player X/Y/Z coordinates and sector number
+- `DNDEBUG` — Display extended debug telemetry
+- `DNCASHMAN` — Throw dollar bills whenever pressing the Use/Spacebar key
+- `DNALLEN` — Displays message: "Buy Major Stryker"
+- `DNBETA` — Displays message: "Pirates Suck!"
+- `DNCORNHOLIO` — Toggle God Mode + infinite Jetpack/Steroids feel (alias for `DNKROZ`)
+- `DNHYPER` — Activate Steroids immediately
+- `DNUNLOCK` — Unlock/open all doors and locks in the level
+- `DNENDING` — Trigger current episode ending cutscene
+---
+Command-Line Parameters (`DUKE3D.EXE`):
+- `/l<level>` / `/v<episode>` — Warp to specific episode and level
+- `/s<1-4>` — Set skill level
+- `/m` — Disable monsters
+- `/t1` — Respawn monsters

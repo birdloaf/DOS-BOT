@@ -1,0 +1,81 @@
+# One game per line. Lines starting with # are ignored. Use "2" not "II" (matching is literal).
+Doom
+Doom 2
+Heretic
+Hexen
+Quake
+Wolfenstein 3D
+Blake Stone
+Duke Nukem 3D
+Duke Nukem 2
+Shadow Warrior
+Blood
+Rise of the Triad
+Descent
+System Shock
+Magic Carpet
+Commander Keen
+Cosmo's Cosmic Adventure
+Dangerous Dave
+Jazz Jackrabbit
+Prince of Persia
+Prince of Persia 2
+Another World
+Flashback
+Lemmings
+Lemmings 2
+Raptor
+Tyrian
+Epic Pinball
+Pinball Fantasies
+Scorched Earth
+Stunts
+Skyroads
+Wacky Wheels
+The Need for Speed
+Test Drive
+SimCity
+SimCity 2000
+Civilization
+Colonization
+Master of Orion
+Pirates
+Railroad Tycoon
+Transport Tycoon
+Theme Park
+Theme Hospital
+Populous
+Dungeon Keeper
+Warcraft 2
+Command and Conquer
+Dune 2
+X-COM UFO Defense
+Syndicate
+Cannon Fodder
+Worms
+The Secret of Monkey Island
+Monkey Island 2
+Day of the Tentacle
+Sam and Max Hit the Road
+Full Throttle
+Indiana Jones and the Fate of Atlantis
+Kings Quest 6
+Space Quest 4
+Leisure Suit Larry
+Alone in the Dark
+Little Big Adventure
+Ultima 7
+Ultima Underworld
+Wing Commander
+Privateer
+TIE Fighter
+X-Wing
+Dark Forces
+Eye of the Beholder
+Dungeon Master
+Wizardry
+Rogue
+Oregon Trail
+Where in the World Is Carmen Sandiego
+Zork
+Mortal Kombat

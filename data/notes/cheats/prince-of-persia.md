@@ -1,0 +1,15 @@
+Cheat Mode Activation:
+- Launch the game with `PRINCE.EXE MEGAHIT` (in v1.0) or `PRINCE.EXE IMPROVED` (in v1.3/v1.4).
+- Once in-game, press the following hotkeys:
+  - `Shift + L` — Advance immediately to the next level (works up to Level 4 without timer penalty; usable on any level)
+  - `Shift + T` — Add extra health (1 additional life container/bottle)
+  - `Shift + W` — Feather-fall / float slowly downward (prevents fatal fall damage)
+  - `Shift + I` — Invert screen upside-down
+  - `Shift + B` — Toggle black/blank background (shows only sprites)
+  - `Shift + S` — Heal 1 lost health point
+  - `Shift + C` — Display room numbers and debug coordinates
+  - `K` — Kill the current on-screen guard instantly
+  - `R` — Resurrect the Prince if killed
+  - `+` / `-` — Increase or decrease remaining time (in minutes)
+  - `H` / `J` / `U` / `N` — View adjacent rooms (Left, Right, Up, Down) without moving the Prince
+  - `Ctrl + A` — Restart current level | `Ctrl + G` — Save game (Levels 3+) | `Ctrl + L` — Load saved game

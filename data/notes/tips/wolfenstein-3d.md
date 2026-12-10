@@ -1,0 +1,12 @@
+- Push suspicious wall sections (`Spacebar`), especially walls displaying **Hitler portraits, eagles, banners, or dead-end alcoves**, to uncover secret treasure and ammo rooms.
+- Use **doorway chokepoints**: open a door, step back around the corner, and pick off guards one by one as they file through the single-tile doorway.
+- **Guards and Officers** drop 4-bullet clips when killed, while **SS Troopers** drop Machine Guns and **Mutants** drop clips—use your Knife on lone sleeping guards to hoard ammo.
+- Tap the **Chaingun** in short controlled bursts; holding down fire drains your 99-bullet cap in under three seconds.
+- Always keep moving laterally when fighting **Bosses** (Hans Grosse, Dr. Schabbs, Adolf Hitler, General Fettgesicht)—standing still for even half a second against dual chainguns is lethal.
+- Listen closely to audio cues: the German shout *"Achtung!"* or *"Spion!"* warns you an enemy has spotted you from behind or an adjacent corridor.
+- Never eat **Dog Food (`+4%` HP)** or **Dirty Water** unless your health is critically low, saving full **First Aid Kits (`+25%` HP)** for after heavy firefights.
+- Collect **1-Up Blue Orbs** only when you are ready to maximize your score—they heal you to `100%` HP, grant `25` bullets, and add an extra life.
+- Remember that **Mutants** make no alert sound when spotting you; watch every doorway carefully on Episodes 2 and 5.
+- On Episode 3's final fight against **Adolf Hitler**, destroy his outer armored mech suit first, then immediately take cover behind pillars as his unarmored form sprints aggressively.
+- Clear every floor thoroughly if aiming for the `100% Kills / Secrets / Treasure` end-of-level bonus points (`10,000` points per category).
+- Save your game at the start of every new floor (`F8` / Menu), as dying restarts the entire floor with only a pistol and 8 bullets.

@@ -1,0 +1,10 @@
+- **Build 2–3 Refineries + Extra Harvesters Early:** Tiberium income is everything; selling your second/third Refinery after it spawns a free Harvester saves power while doubling your ore flow!
+- **Focus Fire (`Focus all units on 1 target at a time`):** Select your entire tank/infantry group and click a single enemy tank or turret—eliminating enemies one by one reduces incoming return fire immediately.
+- **Use Light Scouts / Humvees / Buggies Against Infantry & Rocket Soldiers:** Machine-gun vehicles shred infantry in seconds, whereas heavy **Mammoth Tanks** and **Stealth Tanks** crush enemy armor and structures.
+- **Crush Enemy Infantry with Tanks (`Alt + Click`):** Hold `Alt` and click directly on enemy Rocket Soldiers or Grenadiers to order your Medium/Heavy Tanks to run them over instantaneously!
+- **GDI Orca & Nod Apache Hit-and-Run:** Build 4–6 **Orcas** or **Apaches** with Helipads to snipe isolated enemy **Harvesters** and **Power Plants**—crippling enemy power disables their Obelisks of Light and Advanced Guard Towers!
+- **Guard Your Tiberium Fields:** Park 2–3 Rocket Soldiers or a Guard Tower near your Harvester's harvesting patch so enemy Buggies/Stealth Tanks cannot pick off your economy.
+- **Engineer Rush via APC / Chinook:** Load 5 **Engineers** into an **APC** (GDI) or **Chinook** (Nod), drive straight past enemy defenses to their **Construction Yard**, and capture it to build both factions' tech trees!
+- **Nod Obelisk of Light Chokepoints:** Place Obelisks behind walls or Sandbags with plenty of surplus Power Plants—one Obelisk vaporizes Medium Tanks in 2 shots.
+- **GDI Ion Cannon / Nod Nuclear Strike Priority:** Always target the enemy **Construction Yard** first so the AI cannot rebuild destroyed factories or power plants.
+- **Use Hotkeys (`H` = Center on Construction Yard, `Ctrl + 1–5` = Squads, `X` = Scatter units when an Airstrike or Nuke warning sounds!).**

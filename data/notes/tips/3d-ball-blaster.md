@@ -1,0 +1,10 @@
+- **Balance Your `SpeedStar` Loadout in the Shop:** Since your hovercraft has strict per-item carry caps (e.g., max 5 Land Mines), diversify your starting budget across **1–2 offensive ball-blasters**, **Land Mines**, and **Cloaking/Speed upgrades** rather than spending everything on one weapon.
+- **Sell Unused Gear (`S` Key in Shop) Between Rounds:** If a specific weapon doesn't fit the upcoming arena layout, press `S` in the shop to sell it back and reinvest credits into better shields or mines.
+- **Use `Land Mines` in Front of Your Own Goal Zone:** Drop your 5 Land Mines in a staggered arc outside your goal posts—when the AI rival charges in for a 1-point dunk, they trigger your mines and drop the ball!
+- **Go for `2-Point Long Shots` When Behind on the Clock:** Each round runs on a strict countdown timer; while rushing a 1-point close goal banks safe credits, firing a **2-point long shot** from outside the crease flips close matches in seconds.
+- **Use `Cloaking` to Steal Possession Cleanly:** Activate your cloak right before intersecting the opponent's path so they lose visual lock on your hovercraft while you snatch the ball.
+- **Master `360-Degree Arena Rotation`:** Unlike 1984's *Ballblazer* which locked you to fixed forward/back facings, 3D Ball Blaster allows full 360-degree turning—use your bottom-screen radar map continuously to track the ball and enemy behind you!
+- **Don't Over-Commit Past Mid-Court Without Boost:** If you miss a long shot and lose possession, use thruster bursts immediately to get back between the opponent and your goal before they break away.
+- **Bank Early Round Winnings for Tier-2 Upgrades:** Rush safe 1-point goals in early rounds against slower AI opponents to build up enough prize money for top-tier blasters and cloaking shields.
+- **Watch Arena Traps & Hazards:** Steer clear of floor traps and corner dead-zones where turning slows down your momentum.
+- **Calibrate DOSBox Cycles (`Ctrl + F11 / F12`):** Tune DOSBox CPU cycles before starting a tournament so hovercraft steering feels crisp rather than twitchy or sluggish.

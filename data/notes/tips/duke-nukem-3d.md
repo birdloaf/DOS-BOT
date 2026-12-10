@@ -1,0 +1,12 @@
+- Kick (`~` / Quick Kick key) while firing any weapon simultaneously—Duke can kick with his foot while shooting the Shotgun, Chaingun, or RPG for massive close-range DPS.
+- Use **HoloDuke** (`H` key) in tight rooms or boss arenas; enemies prioritize shooting the holographic decoy, giving you free flank shots.
+- Use **Pipebombs** strategically: toss one around a blind corner, switch away or back up, and detonate it safely when Pig Cops or Enforcers walk past.
+- Freeze **Octabrains** and **Enforcers** with the **Freezethrower**, then shatter them with a single Quick Kick to conserve expensive RPG rockets.
+- Shrink large enemies like **Assault Commanders** and **Battlelords** with the **Shrinker**, then run over them to stomp them flat instantly.
+- Always carry **Steroids** (`R` key): besides doubling movement speed and melee kick damage, Steroids immediately reverse the Shrinker effect if an enemy shrinks you!
+- Watch for **cracked walls** and **explosive canisters**—blasting cracks with an RPG, Pipebomb, or Devastator opens hidden passages packed with Atomic Health (`+50` HP over max).
+- Use the **Jetpack** sparingly in short taps (`J` key) to conserve fuel while reaching high ledges, rooftop vents, and secret switches.
+- Shoot **security cameras** or view monitors at security stations to preview ambushes behind locked doors before opening them.
+- Against **Protector Drones**, strafe diagonally while firing the Chaingun Cannon—their green acid spit travels fast, and their melee slash deals heavy damage.
+- Equip **Night Vision Goggles** (`N` key) in dark vents and underwater caves; they highlight hidden items, switches, and cloaked enemies in bright green.
+- Save **Atomic Health** pickups until your health is already near `100%`, pushing your total HP up to the `200%` overcharge cap.

@@ -1,0 +1,18 @@
+Cheat Codes & Debug Mode:
+- **Enable Debug Mode:** Launch with `WOLF3D.EXE -goobers` (or `-next` in older shareware/v1.0 builds), then hold `Left Shift + Alt + Backspace` during gameplay to activate debug mode.
+- `M + I + L` (press simultaneously, no debug mode required) — Grants 100% health, 99 ammo, all weapons (Chaingun/Machine Gun), both keys, and resets score to 0.
+- `Tab + G` — Toggle God Mode (invincibility) [Debug Mode]
+- `Tab + I` — Free items: adds health, ammo, next weapon, and bonus points [Debug Mode]
+- `Tab + N` — Toggle No Clipping (walk through walls) [Debug Mode]
+- `Tab + W` — Warp to any level (`01`–`10` within current episode) [Debug Mode]
+- `Tab + E` — Instantly finish current level [Debug Mode]
+- `Tab + H` — Hurt self (reduces health by 16%) [Debug Mode]
+- `Tab + S` — Toggle slow-motion mode [Debug Mode]
+- `Tab + B` — Change screen border color [Debug Mode]
+- `Tab + C` — Display actor/door/static object counts [Debug Mode]
+- `Tab + F` — Display current X/Y position and facing angle [Debug Mode]
+- `Tab + M` — Display memory usage stats [Debug Mode]
+- `Tab + P` — Pause screen without "Paused" graphic [Debug Mode]
+- `Tab + Q` — Quit immediately to DOS [Debug Mode]
+- `Tab + T` — Display sprite/sound test viewer [Debug Mode]
+- `Tab + V` — Add extra VBLs (vertical blanking intervals) [Debug Mode]

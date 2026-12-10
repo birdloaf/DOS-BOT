@@ -1,0 +1,6 @@
+langgraph
+langchain-core
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+python-dotenv

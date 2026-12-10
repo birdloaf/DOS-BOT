@@ -1,0 +1,10 @@
+- **Use Subways + Bus Stops Instead of Heavy Highway Grids:** Subways generate zero surface pollution, take zero surface land, and eliminate traffic congestion completely when paired with Bus Stations every 8–10 tiles.
+- **Build `6x6` or `8x8` Superblocks:** Place roads only around the outer perimeter of `6x6` blocks and fill the interior with dense zones and a single `1x1` Small Park in the center—interior tiles automatically connect up to 3 tiles deep from any road!
+- **Water System Efficiency:** Build **Water Pumps** directly adjacent to fresh-water rivers or lakes (or edge-of-map water tiles) to multiply water output by `3x–4x`, and link zones with pipes spaced 2–3 tiles apart.
+- **Don't Over-Zone Early:** Unlike SimCity 1, zoning huge empty tracts in SC2000 wastes cash up front—zone small clusters only when the **RCI Demand Meter** rises above the center line.
+- **Education + Health = High-Tech Industry & Skyscrapers:** Build **Schools, Colleges, and Hospitals** early; an educated populace shifts Industrial demand away from dirty factories toward clean, high-tax **High-Tech / Electronics** buildings!
+- **Reward Buildings Boost Surrounding Value:** Place the **Mayor's House, City Hall, Statue, and Llama Dome** right in the heart of your Commercial/Residential downtown to trigger `4x4` luxury skyscraper growth.
+- **Hydroelectric Dams on Hills:** If your map has terraced hills with water tiles, place **Hydroelectric Power Plants** along waterfalls—they cost only `$400`, never wear out (unlike Coal/Nuclear plants which explode after 50 years!), and produce zero pollution.
+- **Pass Smart City Ordinances Early:** Enable **Smoke Detectors, Pro-Reading Campaign, Pollution Controls, and Conservation** to prevent fires and boost education/land value cheaply.
+- **Replace Aging Power Plants at Year 45:** Coal, Oil, Gas, and Nuclear power plants automatically fail and explode at age 50—check the Query tool (`?`) and rebuild them at age 48!
+- **Arcologies (`Year 2000+`):** Save up for **Plymouth, Forest, and Launch Arcologies** (`$100,000–$150,000`) to pack `30,000–65,000` citizens onto a single `4x4` footprint.
