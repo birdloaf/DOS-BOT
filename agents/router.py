@@ -11,6 +11,8 @@ Pick exactly one route:
 - "tips": the user ASKS how to play, strategy, secrets, how to beat a level or boss.
 - "system": the user ASKS about DOS commands, CONFIG.SYS/AUTOEXEC.BAT, memory, DOSBox
   settings, sound/speed/compatibility problems.
+- "catalog": the user asks WHICH games or topics you have notes, tips or cheats for
+  (e.g. "which games do you have tips on?", "list your games", "what's covered?").
 - "save": the user is GIVING you a note, tip, cheat or fact to remember or store
   (e.g. "remember that...", "add a note...", "I found that..."). Questions are never "save".
 - "chat": greetings, small talk, or anything unrelated.
@@ -26,7 +28,7 @@ Message: {question}"""
 
 
 class RouteChoice(BaseModel):
-    route: Literal["cheats", "tips", "system", "save", "chat"]
+    route: Literal["cheats", "tips", "system", "catalog", "save", "chat"]
     query: str
 
 

@@ -1,1 +1,2 @@
 My game is unstable on tablet, install on Vita next time.
+To install on tablet, go to https://f-droid.org/.
