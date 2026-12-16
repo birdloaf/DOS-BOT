@@ -1,5 +1,10 @@
 from langgraph.graph import StateGraph, START, END
 
+try:
+    from langgraph.checkpoint.memory import InMemorySaver
+except ImportError:  # older langgraph versions
+    from langgraph.checkpoint.memory import MemorySaver as InMemorySaver
+
 from agents.router import router_node
 from agents.researcher import researcher_node
 from agents.scribe import scribe_node
@@ -28,4 +33,5 @@ def build_graph():
     g.add_edge("researcher", "writer")
     g.add_edge("writer", END)
     g.add_edge("scribe", END)
-    return g.compile()
+    # The checkpointer is what gives each thread_id its own short-term memory.
+    return g.compile(checkpointer=InMemorySaver())

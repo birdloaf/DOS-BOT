@@ -10,3 +10,11 @@
 - Never fire the **BFG 9000** blindly: the main plasma ball deals moderate damage, while 40 invisible tracer rays shoot out from *your facing angle* upon impact.
 - Let **Lost Souls** charge into walls or other enemies; they have low pain-chance resistance and are easily staggered with rapid shotgun blasts.
 - Strafe-running (holding Forward + Strafe Left/Right simultaneously) increases your movement speed by roughly `28%` across wide gaps.
+---
+F6 to quicksave
+---
+F9 to quickload
+---
+F6 is quicksave
+---
+F9 is quickload

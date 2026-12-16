@@ -1,11 +1,9 @@
-"""Saving confirmed notes. The .md file is the source of truth; the vector store is updated
-at the same time so the new note is searchable immediately (no --ingest needed)."""
+"""Saving confirmed notes. The .md file is the source of truth; rag/sync.py indexes the change
+before the next search, so a saved note is searchable on your very next question."""
 import re
 from pathlib import Path
 
 import config
-from rag.ingest import make_doc
-from rag.retriever import add_documents
 
 
 def slugify(name: str) -> str:  # same rule as tools/make_stubs.py
@@ -26,7 +24,7 @@ def _key(text: str) -> str:
 
 
 def save_drafts(drafts: list[dict]) -> str:
-    saved, skipped, docs = 0, 0, []
+    saved, skipped = 0, 0
     for d in drafts:
         kind = d["type"]
         slug = slugify(d["game"]) or "user-notes"  # system notes go to system/user-notes.md
@@ -40,9 +38,5 @@ def save_drafts(drafts: list[dict]) -> str:
             continue
 
         path.write_text("\n---\n".join(pieces + [text]) + "\n", encoding="utf-8")
-        docs.append(make_doc(kind, slug, text, len(pieces)))
         saved += 1
-
-    if docs:
-        add_documents(docs)
     return f"Saved {saved} note(s)." + (f" Skipped {skipped} duplicate(s)." if skipped else "")

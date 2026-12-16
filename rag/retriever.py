@@ -18,9 +18,10 @@ def _get_store() -> Chroma:
     return _store
 
 
-def add_documents(docs: list[Document]) -> None:
-    """Add chunks to the live store (used by the Scribe, so no re-ingest is needed)."""
-    _get_store().add_documents(docs)
+def reset_store() -> None:
+    """Forget the open store (used after the index is rebuilt from scratch)."""
+    global _store
+    _store = None
 
 
 def retrieve(
