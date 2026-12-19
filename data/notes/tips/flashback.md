@@ -1,0 +1,10 @@
+- **Always Holster Your Gun (`Enter`) Before Running or Jumping:** Conrad moves slower and cannot grab ledges or perform running jumps while his pistol is drawn!
+- **Master the Combat Roll (`Down` + `Left/Right`):** Rolling lets you duck cleanly underneath enemy laser fire and pop up at close range to shoot guards before they turn around.
+- **Use the Force Field Belt (`Shield`):** Equip your rechargeable Force Field in the inventory—activating it absorbs 1–2 laser hits completely and recharges automatically after a few seconds.
+- **Throw Stones (`Rock`) to Lure Guards & Trigger Mines:** Toss a stone across the floor to detonate trip-mines safely or distract patrolling cyborgs away from switches.
+- **Safe Drop-Down Technique:** Walk to the edge of a pit facing away or press `Down` to hang from the ledge before dropping—dropping from a standing run causes fatal fall damage over 2 stories!
+- **Use the Teleporter Device (`Receiver + Teleporter`):** In later levels (Death Tower and Morphs Planet), throw the Teleporter beacon across laser barriers or pits, then activate the Receiver to warp straight to it!
+- **New Washington Job Board Strategy:** Complete the **Delivery**, **Police Patrol**, and **Mutant Hunt** jobs in order to earn enough credits for the **Fake ID Card** and **Subway Ticket**.
+- **Save at Every Green/Blue Save Crystal Station:** Always backtrack a screen to touch a Save Terminal right after clearing a tough firefight or completing a job.
+- **Death Tower Boss & Cyborgs:** Cyborgs require 4–5 shots to destroy—shoot once, immediately roll away or raise your Force Field, and repeat.
+- **Destroy the Morphs Brain (Final Level):** Place the **Atomic Charge** on the central brain core, immediately pick up your **Teleporter Receiver**, and warp out before the 60-second countdown hits zero!

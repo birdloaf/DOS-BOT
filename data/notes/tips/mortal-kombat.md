@@ -1,0 +1,10 @@
+- **Sweep Kick (`Back + Low Kick`)** is the strongest neutral tool in MK1—it knocks down every opponent cleanly and sets up an immediate cross-up jump kick.
+- **Uppercut (`Down + High Punch`)** deals massive damage and launches opponents across the screen; use it as an anti-air whenever the AI jumps toward you.
+- **Abuse the Jump-Kick → Throw Loop:** Jump forward with a deep **Jump Kick**, and the instant you land next to a blocking opponent, tap `Forward + Low Punch` to execute an un-blockable **Throw**!
+- **Scorpion (`Back, Back, Low Punch`):** Throw the Spear to stun the opponent, walk in for a free **Uppercut**, and repeat whenever they wake up without blocking.
+- **Sub-Zero (`Down, Forward, Low Punch`):** Freeze the opponent mid-screen, then walk up for a **Jump Kick → Sweep** combo (never freeze an already-frozen opponent, or *you* will freeze instead!).
+- **Johnny Cage (`Back, Forward, Low Punch`):** Spam green shadow bolts at full screen, and use his **Shadow Kick (`Back, Forward, Low Kick`)** to punish projectiles.
+- **Sonya Blade (`Back, Back, Low Punch`):** Her Ring Toss recovers faster than almost every other projectile in the game, letting you win full-screen zoning wars easily.
+- **Beating Goro (Sub-Boss):** Never try to throw Goro (he is immune to throws!). Instead, use **Jump-In Kicks** followed immediately by a **Sweep** or **Back-Jump**, baiting his chest-pound taunt.
+- **Beating Shang Tsung (Final Boss):** Rush him down aggressively with **Jump Kicks** and **Special Moves** before he morphs into Goro or Kintaro; if he morphs into Goro, immediately retreat and wait 5 seconds for him to revert.
+- **Block (`Hold Block`)** against rapid multi-hit moves like Liu Kang's Flying Kick and Rayden's Torpedo, then immediately punish with an Uppercut while they recover.

@@ -1,0 +1,10 @@
+- **Equip All 4 Agents with `Miniguns` + `Shields` + `Time Bombs`:** Miniguns shred enemy agents and police in under a second, while Energy Shields absorb sniper and rocket hits.
+- **Use the `Persuadertron` to Build a Civilian/Police Army:** Equip the Persuadertron on your lead agent and walk past crowds of civilians and police—they automatically follow and shoot enemy Syndicate agents for you!
+- **Max Out `Cybernetic Legs (v3)` and `Chest (v3)` First:** Level 3 Cybernetic Legs double your squad's sprint speed across huge maps, and Level 3 Chest armor prevents one-shot Gauss Gun deaths.
+- **Boost `IPA Adrenaline Bars` (`Red`, `Blue`, `Green`) Strategically:** Pump **Blue (Accuracy)** during sniper/assassination missions and **Red (Speed)** when escaping heavy ambushes, but watch for burnout if kept maxed too long.
+- **Blow Up Enemy Vehicles with `Gauss Guns` or `Time Bombs`:** Enemy agents riding in armored cars are immune to bullets—blast the car with a Gauss Gun or drop a Time Bomb in its path to wipe out all 4 occupants at once!
+- **Use `Laser` or `Flamer` in Tight Interior Buildings:** Flamethrowers clear crowded corridors and guard rooms instantaneously without risking stray Gauss rockets blowing up your own team.
+- **Keep Taxes Low (`30%–40%`) on Conquered Territories:** High tax rates (`70%+`) trigger frequent **Rebellions** that force you to replay conquered countries—keep taxes moderate for steady, revolt-free income.
+- **Never Bunch All 4 Agents on a Single Tile:** Spread your squad slightly (`Select individual agents 1–4`) when approaching enemy Syndicate teams so a single Gauss Gun rocket doesn't wipe out your entire squad!
+- **Use `Access Cards` from Fallen Officers:** Search dead police chiefs and security guards (`Loot weapon/item`) to pick up Access Cards needed to enter locked corporate compounds.
+- **Snipe Assassination Targets from Off-Screen:** Use the **Long Range Rifle** with boosted Blue IPA to eliminate VIP targets before their bodyguards even enter alert mode.

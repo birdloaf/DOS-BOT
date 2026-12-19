@@ -1,0 +1,12 @@
+- Master **rocket jumping**: aim straight down, jump, and fire the Rocket Launcher simultaneously to reach secret ledges, Megahealth pickups, and speedrun shortcuts.
+- Respect **Fiends (Demons)**: never stand in a straight hallway in front of them; sidestep right as they crouch to leap, then unload the Super Nailgun while they recover.
+- Kill **Shamblers** from medium range using the **Thunderbolt (Lightning Gun)** or **Super Nailgun**—they take 50% reduced damage from rockets and grenades!
+- Against **Shamblers**, bait their melee swipe by stepping just inside claw range and immediately backing out, preventing them from firing unavoidable lightning bolts.
+- Watch out for **Vores (Shalraths)** in Episode 4: their purple spike-pods track you around corners—lure the projectile into a sharp 90-degree wall corner or pillar to detonate it safely.
+- **Spawns (Tarbabies)** explode violently upon death; always destroy them from a safe distance with the Nailgun or Shotgun rather than close range.
+- **Zombies** cannot be killed permanently with bullets or nails—use **Grenades**, **Rockets**, or **Quad Damage** to gib them completely.
+- Save **Quad Damage** (`4x` weapon output) for rooms packed with Knights, Ogres, and Death Knights, using the **Double-Barreled Shotgun** or **Super Nailgun** to avoid self-splash damage.
+- **Ogres** bounce grenades off walls and down stairs; fight them from higher ground whenever possible so their grenades roll harmlessly below you.
+- Look for **shootable red buttons** and subtly discolored wall panels—many Quake secrets open when hit with a shotgun blast or grenade explosion.
+- Never fire the **Thunderbolt** while underwater—discharging electricity in water instantly kills you and everything else submerged in the pool.
+- Use **Circle-Strafing** around **Death Knights** (Hell Knights) so their sweeping fan of fireballs misses between gaps.

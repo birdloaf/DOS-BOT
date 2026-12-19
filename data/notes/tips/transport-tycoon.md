@@ -1,0 +1,10 @@
+- **Start with Long-Distance Coal or Oil Trains:** Connect a high-output **Coal Mine** to a distant **Power Station** (`100+` tiles away) using a dedicated single-track line—freight payouts scale massively with distance!
+- **Build Ro-Ro (Roll-On, Roll-Off) Multi-Platform Stations:** Design stations with **one-way entry signals on one end and one-way exit signals on the other** so 4–6 trains can load and depart simultaneously without ever deadlocking!
+- **Use Pre-Signals & One-Way Path Signals on Double Tracks:** Always build twin parallel tracks (`One-Way Right` and `One-Way Left`) with signals spaced every 4–5 tiles on mainlines so high-speed express trains never wait behind slower freight trains.
+- **Level Hills Before Laying Track:** Trains lose up to `60%` of their speed climbing steep 1-tile slopes—use the terrain flatten tool on hills along main rail corridors so trains stay at full `80–120 mph` cruise speed.
+- **Place Bus & Mail Loops Inside Large Cities:** Build 3–4 Bus/Truck stations across a big town (`1,500+` pop) to farm local passenger/mail revenue AND boost your **Local Authority Rating** (allowing you to bulldoze town roads for rail stations!).
+- **Plant Trees to Restore Town Rating:** If a Town Council refuses station construction due to "Appalling" rating, plant trees around the town perimeter—each tree boosts your Local Authority approval!
+- **Airports Print Money Mid-to-Late Game:** Build **Large Airports** between two major cities at opposite corners of the map and run **Concordes / Boeing 747s**—zero track maintenance and `$150,000+` per flight!
+- **Replace Vehicles at Age 15–20 Years:** Old trains and planes suffer frequent breakdowns that block tracks and tank station cargo ratings—send aging vehicles to depots for auto-replacement.
+- **Transfer Feeder Networks:** Use trucks or short feeder trains to haul Iron Ore or Grain from multiple small mines/farms to a central hub station, then haul massive 10-car express trains to the Steel Mill/Factory.
+- **Repay Your Initial Bank Loan Quickly:** Every `$10,000` repaid saves annual interest payments—pay off your loan completely within the first 2–3 years.

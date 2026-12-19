@@ -1,0 +1,10 @@
+- **Raise the Release Rate (`F2` to `99`)** as soon as your Blockers or Builders have safely sealed the path—this prevents stragglers from falling behind and beats tight timers.
+- **Use a Single Digger/Basher to Turn Lemmings Around:** If you run out of Blockers, assign a **Miner** or **Digger** one step deep, then immediately assign a **Builder**—the Lemming will bump the step and reverse direction!
+- **Bridge-Stacking Over Deep Drops:** Assign a **Builder** right at the edge of a fatal cliff; when he reaches the end of his 12-step bridge and shrugs, immediately assign another Builder to extend it continuously.
+- **Stop a Builder Early:** To prevent a Builder from hitting his head on a ceiling and turning around, assign him **Basher** or **Digger** on the final brick step.
+- **Free a Blocker Without Killing Him:** You cannot assign a new skill directly to a Blocker—instead, have a **Digger** or **Miner** remove the floor directly beneath the Blocker's feet so he drops safely back into a Walker!
+- **Use Climbers + Floaters (`Athletes`) as Scouts:** Assign one Lemming both **Climber** and **Floater** so he can scale walls ahead of the crowd and build bridges from the far side.
+- **Pause (`F11`) to Plan & Assign Skills:** While paused, you can inspect the entire map and even pre-select the next skill icon before unpausing on tight timing puzzles.
+- **Bomber Timing (`5-Second Countdown`):** Assign a Bomber ~4–5 steps *before* a wall or Blocker so he explodes right at the obstacle rather than walking past it.
+- **Directional Right-Click Selection:** Hold `Right-Click` while clicking a crowd to select *only* Lemmings facing Left or Right, preventing accidental backward bridges!
+- **Check the Saved Percentage Requirement Before Moving:** Many levels allow losing 10%–30% of your Lemmings—don't waste scarce skills saving every single one if sacrificing 2 Blockers secures the win.

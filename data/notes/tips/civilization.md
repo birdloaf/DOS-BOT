@@ -1,0 +1,10 @@
+- **Expand Rapidly Early (`Infinite City Sleaze`):** Found new cities every 3–4 tiles along rivers and coastlines during the first 100 turns—more cities equal exponential science, gold, and unit production.
+- **Irrigate & Road Every Grassland/River Tile Immediately:** Build 1–2 Settlers per city early solely to build **Roads** (adds `+1 Trade` on plains/grassland/desert!) and **Irrigation** (boosts food for rapid city growth).
+- **Bee-Line to Republic & Democracy:** Research **Alphabet → Writing → Literacy → Republic** as fast as possible; switching out of Despotism removes the `2-resource` production penalty and doubles your science output.
+- **Use Caravans to Rush Wonders:** Build Caravans (`50 shields`) in secondary cities and send them into your Wonder city to contribute `50 shields` instantly—allowing you to complete the **Pyramids, Great Library, and Hoover Dam** in 2–3 turns!
+- **Phalanx / Rifleman Fortified on Mountains/Hills:** A single **Phalanx** fortified on a Mountain (`+200%` defense) or Hill (`+100%` defense) stops early Chariot and Legion rushes cold.
+- **Chariots & Knights Are Early Conquest Kings:** Chariots (`Attack 4, Move 2`) cost only `40 shields` and wipe out enemy cities before walls and Pikemen/Musketeers appear.
+- **Build Triremes Safely:** End every Trireme turn adjacent to a **coastline tile** until you research **Navigation**—ending a turn on open ocean risks a 50% chance of sinking!
+- **Sell Obsolete Barracks After Sun Tzu / Gunpowder:** Barracks cost maintenance every turn; sell them in peaceful interior cities once your borders expand outward.
+- **Diplomacy Bribe Trick:** Use **Diplomats** (`30 shields`) to bribe isolated enemy units or entire undefended enemy cities—bribed units join your army instantly with zero upkeep if homed to large cities!
+- **Space Race Victory Setup:** Prioritize **Railroads, Factories, Mfg. Plants, and Hoover Dam** in your top 4–5 cities so you can construct the Apollo Program and Spaceship components in under 15 turns.

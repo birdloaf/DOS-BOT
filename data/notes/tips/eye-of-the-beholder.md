@@ -1,0 +1,10 @@
+- **Master the `Square-Dance` Combat Maneuver:** Stand in an open `2x2` room, attack with your front row (`Right-Click` weapons), immediately sidestep 1 tile (`A` or `D`) before the monster swings back, turn, and repeat—you can defeat powerful monsters without taking a single hit!
+- **Place `2 Fighters/Paladins` in Front and `1 Cleric + 1 Mage` in Back:** Only the front two characters can use standard melee weapons, while back-row characters can throw **Daggers/Darts**, shoot **Bows/Slings**, and cast spells safely!
+- **Use `Polearms` (`Halberd, Spear`) from the Back Row:** Polearms are the *only* melee weapons capable of striking enemies from the back row—equip your Cleric or Ranger with a Halberd!
+- **Pick Up Every `Rock, Dagger, and Dart` You Throw:** Thrown weapons land on the floor tile where they hit—always pick them back up after battle so you never run out of ranged ammo!
+- **Press Every `Loose Stone Button` on Dungeon Walls:** Inspect every wall closely for tiny raised gray bricks (`1x1` pixel buttons)—pressing them opens hidden caches containing **+2/+3 Magic Weapons, Potions of Extra Healing, and Mage Scrolls**!
+- **Always Carry `Slow Poison` and `Neutralize Poison` on Level 3 (Spiders):** Giant Spiders inflict lethal poison; keep at least 2 Cleric spell slots memorized for poison removal before descending to Level 3.
+- **Use `Camp / Rest` Safely Inside Locked Alcoves:** Close iron doors behind your party before clicking **Camp** so wandering monsters don't ambush your casters while memorizing spells!
+- **Never Throw `Fireballs` at Point-Blank Range:** Fireballs explode in a `3x3` area—step at least 2 tiles backward down a corridor before casting Fireball, or you will incinerate your own front line!
+- **Keep `Dwarven Key` and `Kenku Eggs / Special Keys`:** Store key items in a dedicated backpack slot (`never drop keys down pits!`), as several doors on Levels 8–11 require keys found 4 floors earlier.
+- **Defeat `Xanathar` (Final Boss) with the `Wand of Silvias`:** Push Xanathar backward down the central corridor using the **Wand of Silvias** directly into the **Spike Trap** at the end of the hall for an instant victory!

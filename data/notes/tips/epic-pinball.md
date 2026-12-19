@@ -1,0 +1,10 @@
+- **Master the `Dead-Flipper Catch / Cradle`:** Hold up the flipper (`Left Shift` or `Right Shift`) as a fast ball rolls down the inlane—catching and cradling the ball stops it dead, letting you aim precision ramp shots!
+- **Execute a `Post Pass` to Switch Flippers:** While cradling a ball on the left flipper, quickly tap and re-hold the flipper button to bounce the ball across the center post cleanly onto the right flipper!
+- **Never Flip Both Flippers Simultaneously:** Flipping both paddles together opens a wide gap right down the center drain—keep one flipper down while aiming with the other.
+- **Use `Upward Table Nudge (Spacebar)` Just Before Outlane Drains:** When a ball heads toward the far-left or far-right outlane, tap `Spacebar` once right as it hits the rubber post to bounce it back into the inlane!
+- **Plunger Skill Shots (`Down Arrow / Enter`):** Pull the plunger back to ~75% strength instead of 100% on tables like *Super Android* and *Enigma* so the ball drops directly into the top multiplier rollover lanes!
+- **Prioritize `Bonus Multipliers` First on Every Ball:** Complete the top `A-B-C` / `1-2-3` rollover lanes (`use flipper buttons to rotate lit lanes!`) to build a `5x` or `10x` End-of-Ball Bonus Multiplier before chasing multiball!
+- **Aim for `Multiball Locks` Early:** Locking 2–3 balls triggers **Multiball**, where every ramp and target scores `2x–5x` Jackpot points—and you cannot lose your turn until all multiballs drain!
+- **Shoot `Backhand Shots` Up Side Ramps:** Cradling the ball on the right flipper and firing late sends the ball cleanly up the right orbit/ramp without risking a center drain rebound.
+- **Watch Out for `Center Drop-Target Rebounds`:** Shooting straight at center drop targets often rebounds fast straight down the middle—always be ready to nudge (`Spacebar`) or flick a flipper!
+- **Play `Silverball / Pack 1` Tables (`Super Android, Crash and Burn, Enigma`)** to learn consistent ramp rhythms before tackling fast drain-heavy tables like *Pot of Gold* or *Pangaea*.

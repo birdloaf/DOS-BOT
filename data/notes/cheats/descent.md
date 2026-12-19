@@ -1,0 +1,21 @@
+Cheat Codes (Type during flight; disables high scores for that session):
+- `GABBAGABBAHEY` — Enable cheat mode (must be typed first before other codes work!)
+- `RACERX` — Toggle Invulnerability (God Mode)
+- `GUILE` — Toggle Cloak (enemies cannot see you)
+- `TWILIGHT` — Recharge Shields to 100%
+- `FARMERJOE` — Warp to a specific level (prompts for level number `1`–`27`)
+- `BIGRED` — Grant all weapons (Lasers Lv.4, Vulcan, Spreadfire, Plasma, Fusion, Concussion, Homing, Proximity, Smart, Mega) and max ammo
+- `MITZI` — All keys (Blue, Yellow, Red)
+- `BRUIN` — Grant Extra Life
+- `FLASH` — Illuminate the entire mine (full brightness)
+- `AHIMSA` — Toggle Enemy AI firing (enemies stop shooting)
+- `BIOPSY` — Destroy Reactor immediately (triggers countdown)
+- `LUNACY` — Robots move fast and fire rapidly
+- `SCOURGE` — Grant all weapons + full ammo + energy/shields (alternate)
+- `PORGIE` — Mega-rapid-fire weapons
+- `ASTRAL` — Ghost mode (fly through walls)
+---
+Command-Line Parameters (`DESCENT.EXE`):
+- `-nosound` / `-nomusic` — Disable audio to free conventional RAM
+- `-lowmem` — Optimize for 4MB RAM systems
+- `-subtitles` — Enable text subtitles for briefings

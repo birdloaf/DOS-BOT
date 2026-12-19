@@ -1,0 +1,12 @@
+- Save your **Tome of Power** artifacts for boss encounters (Iron Liches, Maulotaurs, D'Sparil)—activating it transforms every weapon into a devastating super-weapon.
+- A Tomed **Dragon Claw** fires spiked energy balls that split into deadly shrapnel, melting Iron Liches in seconds.
+- A Tomed **Hellstaff** summons an area-of-effect crimson acid rain storm that shreds grouped enemies and bosses effortlessly.
+- A Tomed **Gauntlets of the Necromancer** drains enemy health directly into your own HP bar—ideal for healing without spending Quartz Flasks.
+- Use the **Morph Ovum** artifact on dangerous mid-tier enemies like **Ophidians** or **Weredragons** to turn them into harmless chickens.
+- Always keep a **Chaos Device** in your inventory as an emergency panic button—using it teleports you safely back to the start of the level.
+- Plant **Time Bombs of the Ancients** while retreating down narrow corridors; pursuing Sabreclaws and Gargoyles walk straight into the blast.
+- Look closely at walls for **banner tapestries, trident emblems, and slightly recessed textures**—Heretic hides vital Tomes and Enchanted Shields behind push-walls.
+- Use the **Wings of Wrath** flight artifact to reach elevated ledges and bypass hazardous lava/sludge floors (note: flight carries over until the end of the level!).
+- Don't waste **Quartz Flasks** (`+25` HP) when at `85%+` health; wait until dropping below `60%` HP to get full healing value.
+- Against **Maulotaurs**, stay away from narrow corridors where their floor-hugging fire snakes cannot be dodged, and sidestep their bull-rush charges.
+- Use the **Crossbow** (`3`) as your primary workhorse weapon—its three-bolt spread takes out Undead Warriors and Disciples efficiently.

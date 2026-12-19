@@ -1,0 +1,12 @@
+- **Start with Bravo Sector first** (standard difficulty curve), then play **Tango Sector**, and save **Outer Regions** for last when your ship is heavily upgraded.
+- Always prioritize buying **Extra Shields** (`Phase Shield`) early in the hangar—shields regenerate automatically when hit and prevent permanent hull damage.
+- Save up early credits for the **Plasma Cannon** (`$78,000`) or **Auto-Track Minigun** (`$135,000`)—automatic tracking weapons destroy ground turrets and fast fighters without requiring precise alignment.
+- Buy **Energy Modules** (`$35,000` each, up to 5) before buying expensive secondary weapons; each module doubles as an extra life/shield buffer!
+- Sweep back and forth across the bottom of the screen to collect every floating **Cash Crate, Fuel Cell, and Weapon Pod** dropped by ground buildings and planes.
+- Destroy **ground radars, fuel tanks, and hangars** in every wave—ground structures drop the highest concentration of cash bonuses in the game.
+- Save **Megabombs (`Spacebar`)** for wave bosses or moments when enemy bullets completely box you in; they clear every projectile on screen instantly.
+- Remember you can **sell back weapons** in the hangar between missions if you need quick cash to afford a higher-tier shield or energy module.
+- Stay near the **bottom-center** of the screen during boss battles to maximize reaction time against spread-fire lasers and homing missiles.
+- Watch out for **stealth/kamikaze jets** entering from the bottom or sides of the screen on later waves—keep moving constantly rather than parking in one spot.
+- Collect **Monkey / Bonus Icons** in secret waves for massive end-of-wave payout multipliers.
+- Always repair hull damage in the hangar before launching; starting a wave at low hull risks losing expensive installed weapons upon taking heavy hits.

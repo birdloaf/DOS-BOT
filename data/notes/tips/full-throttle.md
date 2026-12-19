@@ -1,0 +1,10 @@
+- **Kick Everything Solid (`Kick` icon on the Skull Wheel):** Ben's boots open locked metal doors, dent tailpipes, reveal hidden wall switches at the Melonweed Junkyard, and distract mechanics!
+- **Climb the Junkyard Chain Safely:** Wait until the ferocious junkyard dog (`Rottweiler`) chases you onto the car pile, jump onto the **Hanging Magnet Chain**, and drop onto the car roof to lock the dog inside!
+- **Use the `Torch` and `Crowbar` at the Gas Station:** Pry open the locked trailer with the Crowbar, grab the **Gas Can** and **Hose**, and siphon fuel from the Corley Motors semi-truck (`suck on the hose before the police siren sounds!`).
+- **Beat All 5 Road Rash Bikers in Order:** Ride down Route 9 until you defeat a Vulture with a **Plank**, use the Plank to beat a Rottweiler with a **Mace**, use the Mace to win a **Chainsaw**, use the Chainsaw to win **Fertilizer**, and throw Fertilizer at a **Cavefish** to steal his **Goggles**!
+- **Wear the `Cavefish Goggles` on Route 9:** Put on the Cavefish Goggles while riding the highway to spot the glowing green **`CAVE`** sign marking their hidden canyon ramp!
+- **Steal the Ramp from the Cavefish Canyon:** Push the Cavefish's hidden **Hover-Ramp** (`Kick` the bolts!) onto your bike trailer so you can jump the collapsed **Poyzn Gorge** bridge!
+- **Use `Bunnies` to Clear the Minefield:** Buy/collect wind-up **Bunnies** from the souvenir stand (`use the Box of Bunnies on the Minefield`) to detonate a safe path through the mines, then pick up the surviving batteries!
+- **Sabotage the Demolition Derby (`Vulture Hideout`):** Use the **Ramp** and **Booster** inside the Derby arena to launch onto the roof of Emmet's truck and disable Ripburger's henchmen!
+- **Stop Ripburger's Semi-Truck Finale:** Climb inside the Corley Motors cab, pull the **Emergency Brake**, open the hood grille, and use the **Crowbar** on the engine fan before Ripburger shoots you!
+- **Watch the Full Credits After Beating the Game:** Full Throttle features a hilarious post-credits Easter egg sequence featuring the LucasArts development team.

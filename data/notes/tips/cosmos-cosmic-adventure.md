@@ -1,0 +1,10 @@
+- **Suction Cup Hands Mechanic:** Jump against *any* vertical wall (`Left/Right` held toward wall) to cling with Cosmo's suction hands, then tap `Jump` repeatedly to climb straight up high cliffs and secret shafts!
+- **Stomp Everything:** Jumping onto enemies from above squashes almost every creature in the game safely without taking damage (except spiky plants and fire hazards).
+- **Save Bombs (`Alt` key) for Cracked Walls & Barriers:** Look for cracked stone blocks, floor hatches, and locked gates—dropping a bomb beside them blasts open hidden bonus rooms.
+- **Collect Star Gems and Power Bars:** Gathering 50/100 stars awards extra health bars (up to 5 bars) and bonus points; pick up **Hamburger/Energy** icons whenever damaged.
+- **Use Spring Plants and Floating Bubbles:** Time your jump button right as you bounce on spring flora or ride rising air bubbles to reach cloud-level secret caches.
+- **Watch out for Falling Stalactites and Ceiling Droppers:** Pause briefly beneath cave ceilings to bait stalactites into falling before running underneath.
+- **Hang from Overhead Pipes/Vines:** Jump up to grab ceiling vines and traverse across wide acid pits safely.
+- **Bonus End-of-Level Tally:** Collecting high numbers of stars and bombs before touching the exit sign triggers a bonus multiplier stage.
+- **Explore Every Dead-End Ledge:** Cosmo levels frequently reward climbing the tallest exterior walls with secret rooms full of extra health and bombs.
+- **Save at Level Start:** Use the `F1` menu to save your progress at the start of each stage, especially in Episode 2 and Episode 3 where platforming precision tightens.

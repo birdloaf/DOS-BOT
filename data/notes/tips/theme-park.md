@@ -1,0 +1,10 @@
+- **Salty Fries + Ice-Filled Drinks Combo:** Set **Salt on Fries/Burgers to Maximum** and **Ice on Cola/Drinks to Maximum**—salty food makes guests immediately thirsty, and high ice lowers ingredient restocking costs while boosting profit margins!
+- **Place Benches & Trash Cans Everywhere:** Unhappy, tired, or nauseous guests tank your Park Rating; place benches near high-intensity rides (Roller Coasters) and place **1 Handyman on a tight patrol zone** near every food court.
+- **Hire Mechanics Early & Set Patrol Zones:** Rides break down constantly without Mechanics; assign 1 Mechanic to patrol every 2–3 rides so rides never catch fire or explode!
+- **Charge High Admission OR High Ride Prices (Not Both):** Either charge a high park entry ticket (`$80–$120`) with cheap rides, or low entry (`$10–$20`) with steep ride/shop prices (`$15–$25`).
+- **Use Entertainers (`Clowns/Pirates`) in Long Queues:** Place an Entertainer right beside your longest Roller Coaster queue line to keep waiting guests happy so they don't leave angry.
+- **Research Rides & Shops at `50%` Funding:** Maxing all 5 research sliders drains cash too fast—focus on **Rides** and **Shops** first to unlock the **Wooden Roller Coaster**, **Corkscrew**, and **Bouncy Castle**.
+- **Place Restrooms (`Toilets`) Behind Food Courts:** Guests drinking lots of sodas need restrooms immediately—build 2–3 Toilets per sector so queues never cause accidents.
+- **Upgrade Bus Capacity:** Invest early in **larger Buses** in the transport menu so more guests arrive per hour, multiplying your daily ticket revenue.
+- **Watch Stock Market & Annual Awards:** Winning the **Cleanest Park** or **Safest Park** annual award grants massive cash prizes and surges guest attendance.
+- **Never Over-Extend Loans:** Keep bank loans small and pay them down quickly once your first Roller Coaster and Food Court start printing daily profits.

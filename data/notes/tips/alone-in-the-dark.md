@@ -1,0 +1,10 @@
+- **Push the `Wardrobe` and `Chest` Over the Windows Immediately:** Within 10 seconds of starting in the attic, push the heavy chest onto the floor trapdoor and push the wardrobe in front of the window to block both monsters from entering!
+- **Search Every Bookshelf, Desk, and Crate (`Search` action):** Vital survival items—including the **Oil Lamp, Revolver, Cavalry Sabre, Matches, and Keys**—are hidden inside drawers and bookshelves.
+- **Never Waste Bullets on Ghosts or Invincible Spirits:** Bullets pass right through floating ghosts and cause zero damage; sprint past them or place the **Talisman / Gramophone record** to banish them!
+- **Turn Off Your `Oil Lamp` (`Put Out`) When Not in Dark Tunnels:** Your Oil Lamp consumes oil continuously while lit—extinguish it in well-lit hallways and save the oil for the pitch-black underground caverns!
+- **Use the `Cavalry Sabre` on Zombies & Rats:** The Sabre has infinite durability and kills zombies cleanly in 3–4 slashes without wasting scarce Revolver or Shotgun shells.
+- **Shoot `Paintings` with the `Bow & Arrows`:** In the upper gallery, fire an arrow at the portrait of the **Indian Chief** and throw the **Blanket** over the **Axe-throwing Statue** to bypass instant-death traps!
+- **Read Every Book & Parchment Carefully—Except Evil Tomes:** Reading certain forbidden books (`Necronomicon` / `De Vermis Mysteriis`) instantly drains your health to zero unless you read them while standing inside the **Library Pentagram**!
+- **Use the `Mirror` Against the `Statue / Medusa`:** Place the handheld **Mirror** on the pedestal facing the demonic statue in the hallway to shatter it with its own gaze!
+- **Avoid Stepping on `Dark Water` in the Underground Caverns:** Leaping worm-monsters burst out of underground pools—stick strictly to dry stone ledges and jump gaps using `Athletic / Run + Jump`.
+- **Defeat the Final Subterranean Tree Boss:** Throw your **Lit Oil Lamp** (`Throw` action) directly onto the giant demonic tree at the altar—it burns down immediately without needing a single bullet!

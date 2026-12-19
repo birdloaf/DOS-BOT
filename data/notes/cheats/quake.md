@@ -1,0 +1,21 @@
+Console Cheats (Press `~` to open console):
+- `GOD` — Toggle God Mode (invulnerability)
+- `IMPULSE 9` — Grant all weapons, full ammo, and both silver/gold keys
+- `IMPULSE 255` — Grant Quad Damage powerup
+- `IMPULSE 11` — Give one Rune (repeat up to 4 times for all 4 episode runes)
+- `NOCLIP` — Toggle No Clipping (fly and pass through walls)
+- `NOTARGET` — Enemies ignore the player unless attacked
+- `FLY` — Toggle flight mode (use Jump/Swim keys for altitude)
+- `GIVE <item> <amount>` — Spawn item/ammo directly:
+  - `GIVE H 250` (250 Health)
+  - `GIVE S 200` (Shells), `GIVE N 200` (Nails), `GIVE R 100` (Rockets), `GIVE C 100` (Cells)
+  - `GIVE 2` through `8` (Specific weapons: 2=Shotgun, 3=Super Shotgun, 4=Nailgun, 5=Super Nailgun, 6=Grenade Launcher, 7=Rocket Launcher, 8=Thunderbolt)
+- `MAP <mapname>` — Warp directly to map (`start`, `e1m1`–`e1m8`, `e2m1`–`e2m7`, `e3m1`–`e3m7`, `e4m1`–`e4m8`, `end`, `dm1`–`dm6`)
+- `CHANGELEVEL <mapname>` — Change map while keeping current inventory
+- `SKILL <0-3>` — Set difficulty (`0`=Easy, `1`=Normal, `2`=Hard, `3`=Nightmare) on next map load
+- `SV_GRAVITY <value>` — Set world gravity (default `800`; lower for moon-jump physics)
+- `SV_MAXSPEED <value>` — Adjust player movement speed (default `320`)
+- `SV_FRICTION <value>` — Adjust floor friction (default `4`)
+- `TIMEREFRESH` — Benchmark 360-degree rendering FPS
+- `R_DRAWFLAT 1` — Render untextured flat-shaded polygons
+- `R_FULLBRIGHT 1` — Disable dynamic lighting/shadows (full brightness everywhere)

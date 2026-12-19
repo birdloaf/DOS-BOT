@@ -1,0 +1,10 @@
+- **Combat Rhythm (Shield + Blast):** Never engage guards in a straight shootout—tap `Fire` (`Spacebar`) to fire a quick bolt, immediately hold `Fire` for 1 second to deploy an **Energy Shield**, and then hold `Fire` for 2 full seconds to charge a **Shield-Piercing Plasma Blast**!
+- **Kick the Slug-Worms Immediately:** In Level 1, spam `Kick` (`Spacebar` tap) while running right to kill every black poison slug before it leaps at your ankles—one bite is fatal.
+- **Swim Upward First in Level 1:** When you land in the lake at the very start, immediately swim **upward** to the surface before the tentacle grabs your legs!
+- **Swing the Cage in Level 2:** Alternate `Left` and `Right` arrows rapidly inside the hanging cage until it crashes onto the guard below, then immediately pick up his fallen laser pistol!
+- **Never Let Your Gun Run Out of Charge:** Keep an eye on the gun's energy glow; if depleted, retreat to a **Green Recharging Wall Orb** to refill your pistol before advancing.
+- **Shatter Locked Doors with Full-Charge Blasts:** Whenever you encounter a heavy metal blast door, charge your laser for 2 full seconds and fire to blow it off its hinges.
+- **Cave Flood Escape (Level 5):** As soon as you blast the cavern wall and water rushes in, sprint left (`Hold Shift + Left`) without stopping and jump over every rock ledge in one fluid motion.
+- **Help Buddy Boost You Up:** After rescuing your alien companion ("Buddy"), wait for him to crawl through air vents and unlock doors from the opposite side—protect him by shielding his flanks!
+- **Write Down Every 4-Letter Level Code:** Another World has no mid-level manual save, so note the 4-letter code shown at the start of every checkpoint (`F1` / `C`).
+- **Arena Battle Tank (Level 7):** Press the glowing cockpit buttons in order to activate your shields, fire lasers at the opposing tank, and hit the **Eject** button right before your pod explodes!

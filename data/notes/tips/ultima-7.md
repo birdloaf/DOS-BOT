@@ -1,0 +1,10 @@
+- **Recruit a Full 8-Member Party Early:** Pick up **Iolo** immediately in Trinsic, then travel north to Britain, Paws, and Jhelom to recruit **Spark, Shamino, Dupre, Jaana, Sentri, and Katrina**—their combined inventory and combat power carry you through the game.
+- **Double-Click Every Sack, Barrel, Desk, and Corpse:** Ultima 7 is completely interactive—vital keys, gold nuggets, spell reagents, and magic scrolls sit inside ordinary crates and pockets!
+- **Use `Iolo's Crossbow` + `Triple Crossbow` Early:** Ranged weapons let your companions attack from across rivers and walls without taking melee return damage.
+- **Keep a `Sextant` and `Map` in the Avatar's Backpack:** Double-clicking the Sextant displays your exact Latitude/Longitude coordinates, making it easy to locate hidden shrines, dungeons, and islands.
+- **Buy the `Magic Carpet` or `Ship Deed`:** Securing the **Magic Carpet** (found near Serpent's Hold / Vesper after progressing the story) lets your entire 8-person party fly over mountains and oceans with zero random encounters!
+- **Stockpile `Black Pearl, Mandrake Root, Blood Moss, and Sulfurous Ash`:** Visit Reagent shops in Britain, Moonglow, and Buccaneer's Den to keep 50+ of each reagent for **Fireball, Great Heal, Mass Cure, and Unlock Magic**!
+- **Forge the `Blackrock Sword` in Cove / Isle of Fire:** Completing the *Forge of Virtue* quest awards the **Blackrock Sword**, which slays dragons and demons in 1–2 hits and grants instant full mana/healing powers!
+- **Feed Your Party Regularly:** Keep bread, mutton, and fruit in your packs—starving companions drop to `1 HP` and refuse to fight until fed!
+- **Train Combat & Strength at Trainers (`Britain, Jhelom, Trinsic`):** Spend your gold on trainers whenever party members level up to boost **Strength** (increases carry weight!) and **Combat** (boosts hit accuracy).
+- **Use `Mark` and `Recall` Stones:** Cast **Mark** on a Virtuestone inside key cities (Britain, Moonglow, Serpent's Hold) so you can teleport back instantly anytime with **Recall**!

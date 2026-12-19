@@ -1,0 +1,10 @@
+- **Always Wear a `Lubber` (Prophylactic) Before Visiting the Prostitute:** Buy a Lubber from the convenience store (`say "Lubber" or pick from shelf`) and `Wear Lubber` before going upstairs at Lefty's—forgetting results in an instant humorous game over!
+- **Remove the `Lubber` Immediately Afterward (`Remove Lubber`):** Walking outside onto the streets of Lost Wages while still wearing it gets you arrested by the police immediately!
+- **Never Walk into Dark Alleys Alone:** Muggers wait in every unlit alley—stay on well-lit sidewalks and call a **Cab (`Hail Cab`)** to travel between Lefty's, the Casino, the Chapel, and the Disco.
+- **Always Pay the `Cab Driver`:** Exiting a taxi without paying (`Pay Driver`) prompts the cabbie to beat Larry up and steal all your cash!
+- **Farm `$250+` at the `Casino Slots / Blackjack` Early:** Save (`F5`) right next to a slot machine or blackjack table, bet the maximum, reload (`F7`) on losses, and save after every win until you have `$250+`.
+- **Buy the `Rose`, `Box of Candy`, and `Diamond Ring`:** You need the **Apple** (from Lefty's barrel), **Rose**, **Candy**, and **Ring** to win over Fawn at the Disco and marry her at the Wedding Chapel!
+- **Give the `Wine` to the `Drunk` Outside Lefty's:** Buy a bottle of **Wine** from the convenience store and give it to the alley bum—he rewards you with the **Pocket Knife** needed to cut yourself free later!
+- **Tie the `Rope` to the Railing Before Climbing Out the Penthouse Window:** When trapped on the ledge outside Eve's Penthouse, tie the **Rope** (`Tie Rope`) so you can safely reach the **Hammer** in the adjacent bucket!
+- **Turn On the `Radio` in the Penthouse Suite:** Listening to the Penthouse radio reveals the phone number for the **Ajax Liquor / Love Master** service needed to pass the security guard.
+- **Give the `Apple` to `Eve` in the Hot Tub:** Once you reach the rooftop pool, offer the **Apple** to Eve to trigger the final fireworks ending!

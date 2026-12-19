@@ -1,0 +1,12 @@
+- **Always Pave Ground with Concrete Slabs First:** Lay `2x2` or `3x3` Concrete Slabs before placing any building so structures spawn at `100%` HP instead of `50%` damaged.
+- **Build 2 Refineries + 3–4 Harvesters Early:** Spice fields deplete quickly; having multiple Harvesters with Carryalls ensures uninterrupted credit flow.
+- **Build a High-Tech Factory for Carryalls:** Carryalls automatically airlift full Harvesters back to Refineries (doubling spice income) AND airlift damaged tanks to your **Repair Facility**!
+- **Protect Harvesters from Sandworms:** Watch the radar for red worm-sign ripples; immediately order Harvesters onto rocky terrain (`Carryall pickup`) whenever a Sandworm approaches, as Sandworms can only travel on sand!
+- **Rocket Turrets Over Gun Turrets:** Skip basic Gun Turrets once available and surround your rocky perimeter with **Rocket Turrets**—they outrange enemy Siege Tanks and shoot down incoming Carryalls/Ornithopters.
+- **House Super-Weapons & Unique Units:**
+  - **Atreides:** **Sonic Tanks** fire wave beams that hit every unit in a straight line (keep friendly units out of the line of fire!), plus **Fremen** stealth infantry.
+  - **Harkonnen:** **Devastators** are nuclear-powered heavy tanks (press self-destruct when surrounded!) and the **Death Hand Missile** nukes enemy bases.
+  - **Ordos:** **Deviators** fire nerve gas that temporarily converts enemy Siege Tanks and Devastators to fight for you!
+- **Guard Your Base with `Guard` Mode Units:** Set newly built Siege Tanks and Missile Tanks to **Guard** stance along your base entrance so they automatically engage raiding squads.
+- **Target Enemy Starports and Heavy Factories First:** Destroying the AI's Construction Yard and Heavy Factory stops all unit reinforcement immediately.
+- **Use Saboteurs (Ordos) or Troopers for Stealth Kills:** Send Saboteurs around cliff edges to detonate enemy Windtraps and Construction Yards in a single blast.

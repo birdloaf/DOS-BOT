@@ -1,0 +1,10 @@
+- **Flush Small Items Between Timelines Constantly:** Whenever Hoagie (Past), Bernard (Present), or Laverne (Future) gets stuck, try flushing every small inventory item through the **Chron-O-John** to the other two characters!
+- **Alter History in the Past to Unlock the Future:** Actions Hoagie takes in Colonial America directly reshape the Future—for example, getting **George Washington to chop down the Kumquat Tree** clears the rooftop blockage trapping Laverne 400 years later!
+- **Win the Beauty Contest in the Future (Laverne):** Dress up the Tentacle mummy using **Spaghetti, a Fork, Dentures, and Laughing Gas** to win Best Hair, Best Smile, and Best Laugh at the Human Show!
+- **Get the Gold Quill & Vinegar in the Past:** Help **Betsy Ross** change the US Flag pattern using the **Tentacle Blueprints**—she will sew a Giant Tentacle Flag that Laverne can wear as a disguise in the Future!
+- **Make It Rain in the Past to Power the Future:** Have Hoagie soap up the dirty carriage outside the inn (`Brush + Soap + Bucket of Water`)—washing the carriage always triggers a rainstorm, letting **Ben Franklin** charge the **Super Battery** with his kite!
+- **Steal the Diamond from Dr. Fred's Safe:** Watch Dr. Fred open his office safe from the air vent, or trick him into sleepwalking so Bernard can grab the **Diamond** needed to fix the Chron-O-John!
+- **Free the Hamster & Thaw It 200 Years Later:** Put the Hamster in the **Ice Machine** in Bernard's Present, then have Laverne thaw it in the **Microwave** in the Future and warm it with the **Sweater**!
+- **Use the `Fake Barf` and `Chattering Teeth`:** Place Fake Barf on the floor in the Present to trick the convention guest out of his room, and chase the cat with Chattering Teeth to get the **Squeaky Toy**.
+- **Switch Characters Frequently (`Portrait Icons`):** Talking to an NPC in one era often reveals the exact hint needed by another character in a different century.
+- **Defeat Purple Tentacle at the End:** Use the **Bowling Ball** in the Past to bowl over the army of Purple Tentacles in the mansion basement!

@@ -1,0 +1,10 @@
+- **Build in `3x3` Donut Blocks:** Surround every `3x3` Residential, Commercial, or Industrial zone with a 1-tile perimeter of Railroad tracks—this gives every zone full transit access with zero wasted inner tiles.
+- **Use Railroads Instead of Roads Everywhere:** Railroads cost `$20` vs. `$10` for roads, generate **zero air pollution**, never suffer traffic jams, and prevent crime spikes!
+- **Build Coal Power Plants (`$3,000`) Early, Nuclear (`$5,000`) Later:** Coal plants are cheap and reliable early on (place them on the far edge of the map so wind blows pollution off-screen); switch to Nuclear once rich, as Nuclear produces zero pollution.
+- **Never Overbuild Police & Fire Stations Early:** Place only 1–2 Police/Fire stations initially and fund them at `70%–80%` until population exceeds `20,000`, keeping your budget firmly in the green.
+- **Balance Zone Ratios (`2 Residential : 1 Commercial : 1 Industrial`):** Commercial zones only thrive once Residential population grows; place Industrial on map edges and Commercial in the city center to boost Land Value.
+- **Waterfront Land Value Multiplier:** Placing Residential and Commercial zones directly adjacent to rivers or coastlines boosts Land Value to `High/Very High`, accelerating skyscraper (`TOP`) evolution!
+- **Parks (`$10`) Raise Land Value & Curb Pollution:** Fill odd `1x1` gaps between zones with Parks to transform low-income slums into high-tax luxury towers.
+- **Seaport & Airport Timing:** Only build a Seaport (`$5,000`) when Industrial demand stalls, and build an Airport (`$10,000`) only when Commercial demand caps out.
+- **Power Lines Cross Water & Rails:** Drag Power Lines across rivers to connect isolated islands without needing bridges.
+- **Save Before Triggering Gifts:** Stadiums, Zoos, and Amusement Parks boost surrounding land value—place them near Residential cores for maximum population booms.

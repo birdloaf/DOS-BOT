@@ -1,0 +1,12 @@
+- Use the **Katana (`1`)** aggressively in early levels—it deals massive silent damage, saves ammo, and cleanly slices Coolies and Ninjas in half.
+- Switch the **Riot Gun (`3`)** to **4-shell burst mode** (`Alt-Fire` / pressing `3` again) to obliterate Tough Ninjas and Rippers in a single trigger pull.
+- Pick up and carry **Ripper Hearts** dropped by slain Rippers—using them summons a friendly mini-Ripper ally that fights enemies for you!
+- Pick up **Guardian Heads** (`0`) to unleash rapid-fire fireball streams, napalm rings, or heat-seeking fire walls.
+- Toss **Smoke Bombs** (`Cloak`) when ambushed by high-damage Shadow Ninjas or Rocket Ninjas so they lose target lock.
+- Plant **Sticky Bombs** directly onto charging enemies or vehicles—they latch onto the target and detonate for massive damage.
+- Watch out for **Coolies** carrying explosive barrels: shoot them from a distance so their suicide explosion damages nearby enemies, and kill the **Coolie Ghost** that spawns afterward!
+- Use **Gas Bombs** in enclosed rooms and guardhouses to clear out entire squads through walls without exposing yourself to gunfire.
+- Save **Nuclear Warheads** (secondary mode of the Missile Launcher—press `5` twice to arm) for massive outdoor arenas and boss fights, then sprint behind solid cover immediately!
+- Interact with **arcade machines, Pachinko parlors, toilets, and fortune cookies**—many restore health or reveal secret passages.
+- Shoot **cracked walls** and push sliding shoji screens to find hidden Repair Kits (`+50` Shield) and Fortune Cookies (`+50` Overcharge Health).
+- Against **Sumo Sky** and **Zilla**, stay airborne or circle-strafe continuously while unloading the **Railgun (`6`)** (which penetrates multiple targets in a straight line).

@@ -1,0 +1,12 @@
+- Master the **Super Shotgun (`3`)**: it fires 20 pellets instead of 7, killing Pinky Demons, Cacodemons, and Hell Knights in 1–2 point-blank blasts.
+- Prioritize **Arch-Viles** above every other enemy—break line-of-sight behind a pillar right before their flame erupts, as their attack is line-of-sight based.
+- Use **Chaingun** stun-locking against **Pain Elementals** and **Arachnotrons** to prevent them from spawning Lost Souls or firing plasma streams.
+- Kill **Pain Elementals** right next to a wall if possible—if all 4 directions around them are blocked when they die, their 3 death-spawned Lost Souls fail to appear.
+- Bait **Mancubi** into wide open spaces; their three-volley spread pattern follows a predictable `Left-Right -> Center-Spread -> Opposite-Spread` rhythm.
+- Against **Revenants**, watch the missile smoke trail: homing rockets emit thick smoke puffs, while straight-flying rockets leave no smoke.
+- Trigger infighting between **Cyberdemons** and **Spider Masterminds** (as in MAP20 *Gotcha!*); the Spider Mastermind's rapid hitscan chaingun usually staggers the Cyberdemon.
+- Conserve **Cell ammo** for the Plasma Rifle against Arch-Viles and Chaingunners, saving the BFG 9000 for crowded slaughter rooms.
+- Watch out for **Chaingunners** (Heavy Weapon Dudes)—unlike Shotgun Guys, they fire continuously until you break line-of-sight or kill them.
+- In MAP30 (*Icon of Sin*), fire rockets into John Romero's exposed brain only when the lift reaches the exact peak of its upward travel.
+- Grab **Megaspheres** (`200% Health + 200% Armor`) only when both stats are low, since picking one up overwrites existing values rather than adding to them.
+- Always check behind starting spawns on MAP01–MAP32; many Doom 2 levels hide early shotguns, chainsaws, or secrets right behind you.

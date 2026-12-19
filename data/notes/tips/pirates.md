@@ -1,0 +1,10 @@
+- **Start in the 1660s ("The Buccaneer Heroes"):** The 1660s era offers the richest Spanish Treasure Fleets, bustling ports, and balanced pirate-hunter activity for beginners.
+- **Sail Small, Fast Ships (`Sloop` or `Barque`) for Combat:** Large Spanish Galleons turn like bricks—capture a fast **Sloop** or **Pinnace**, upgrade its sails, and outmaneuver huge warships while raking their stern with chain-shot!
+- **Use Chain-Shot (`C`) vs. Round-Shot (`R`) Smartly:** Fire **Chain-Shot** at long range to shred the enemy's sails and immobilize them, then pull alongside (`Grapple`) to board with superior crew numbers!
+- **Never Over-Crew a Small Ship:** Keeping `300+` pirates aboard a tiny Sloop tanks crew morale rapidly—capture a **Frigate** or **Fast Galleon** as your flagship cargo carrier while fighting from a nimble escort!
+- **Divide the Plunder Every 2–3 Years:** Once crew morale drops to *Unhappy* or *Mutinous*, sail to a friendly port, **Divide the Plunder**, and start a fresh expedition with boosted rank and reputation.
+- **Marry a Governor's Daughter (`Beauty` over `Plain`):** Higher-tier Governor's Daughters give you direct tips on **Silver Train schedules, Treasure Fleet routes, and buried family clues**!
+- **Always Buy Map Pieces in Taverns:** Spend `100–500` gold in taverns to buy map fragments leading to your **Lost Family Members** and **Inca/Aztec Lost Cities**—rescuing all 4 relatives yields massive retirement points.
+- **Attack Towns by Land When Possible:** Land just outside a heavily fortified port (`2+` forts) and march overland—you bypass sea cannon batteries completely and win an easy sword duel against the Captain of the Guard!
+- **Keep High Gold in Your Personal Stash:** Your final retirement rank (*Governor*, *Duke*, *King's Advisor*) depends heavily on personal gold accumulated across expeditions, not just ship cargo.
+- **Watch the Wind Direction Flag:** Always keep the **Weather Gauge (windward side)** in naval battles so you dictate the engagement range and boarding angle.

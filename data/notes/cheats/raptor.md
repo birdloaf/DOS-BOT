@@ -1,0 +1,12 @@
+Cheat Codes & Secrets:
+- **God Mode / Invincibility:** Start the game with `RAP.EXE -GOD` (or `RAP.EXE /GOD` in select versions), or press `Backspace` during gameplay while holding `Alt + Ctrl` in debug builds.
+- **Full Weapons & Cash:** Launch with `RAP.EXE -POWER` (supported Apogee releases) or edit save files (`CHAR0000.SAV`–`CHAR0003.SAV`) with a hex editor to set cash bytes at offset `0x24` to `FF FF 0F` (1,048,575 credits).
+- **Hidden Bonus Dates (System Clock Easter Eggs):** Set your DOS system date (`DATE` command) before launching `RAP.EXE` to unlock special enemy graphics and bonus items:
+  - `05-16` (May 16 — Scott Host's birthday): Enemies wear party hats / special sprites
+  - `12-25` (December 25 — Christmas): Santa hats and holiday bonuses
+  - `10-31` (October 31 — Halloween): Pumpkin/Halloween enemy replacements
+  - `04-01` (April 1 — April Fools): Alternate gag graphics
+- **Shield & Megabomb Hotkeys:**
+  - `Spacebar` — Fire Megabomb (clears screen projectiles + heavy damage)
+  - `Enter` — Cycle active secondary weapon
+  - `P` — Pause game

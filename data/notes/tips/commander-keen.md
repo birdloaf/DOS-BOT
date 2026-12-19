@@ -1,0 +1,11 @@
+- Master the **Impossible Pogo Trick** in Keen 4–6: run forward, press `Jump` (`Ctrl`), and immediately tap `Pogo` (`Alt`) mid-leap to launch nearly twice as high as a normal pogo jump!
+- Always **look down (`Down Arrow` hold)** before jumping into blind pits in Keen 4–6—the camera pans downward so you never land blindly on spikes or hazards.
+- Shoot **Poison Slugs** and **Licks** from a distance in Keen 4; Licks breathe lethal fire when close, and Poison Slugs leave toxic puddles behind.
+- In **Keen 1–3**, save your **Raygun charges** for **Vorticon Commanders** and **Garg** rushes—you can safely jump over Yorps and Pat-Pats without wasting ammo.
+- **Shoot switches and bridge controls** across chasms in Keen 1–3 when you cannot reach them on foot.
+- Collect **100 Vitality drops** (candy, soda, pizza, gems) for an extra life—always clear high ledges with your Pogo Stick to reach 1-Up collectibles.
+- In Keen 4, watch out for **Berkeloids** (floating fire creatures)—they cannot be killed with the Neural Stunner, so jump over them cleanly when they float low.
+- Use **Gnosticene Ancients** rescue order strategically in Keen 4: rescue the elder in the **Border Village** and **Slug Village** early to build confidence before tackling the **Pyramid of the Forbidden**.
+- In Keen 5 (*Armageddon Machine*), shoot **Fuse Boxes** or jump onto **Robo Red** platforms carefully—Robo Red fires relentless laser volleys if alerted.
+- Save your game (`F5` / Menu) on the **World Map** after every single completed stage so you never lose progress to a sudden hazard.
+- Look for **hidden passages behind waterfall tiles and false walls**—if a wall border looks slightly disconnected, walk into it to find secret 1-Up rooms.

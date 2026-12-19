@@ -1,0 +1,13 @@
+- Read every **on-screen plaque and message** when flipping switches—Hexen uses hub-based progression where pulling a lever in one map opens a door in a completely different map!
+- **Class Selection Strategy:**
+  - **Fighter:** Fastest movement, highest armor/HP, devastating melee (`Timon's Axe` and `Hammer of Retribution`).
+  - **Cleric:** Balanced hybrid; his **Serpent Staff** drains health on melee hit, and **Wraithverge** is the strongest crowd-clearing weapon in the game.
+  - **Mage:** Fragile early on, but **Frost Shards** freeze enemies solid (which shatter into lethal ice splinters) and **Arc of Death** stunlocks bosses.
+- Smash **stained-glass windows, pottery urns, and dead trees**—many conceal Quartz Flasks, Mana vials, and hidden switches.
+- Use **Flechettes** differently depending on your class: the Fighter throws them like standard grenades, the Cleric drops a lingering poison gas cloud, and the Mage plants a proximity time-bomb!
+- Deflect enemy projectiles back at attackers using the **Disc of Repulsion** artifact—it even reflects Heresiarch and Zedek spells!
+- Never stand still in front of **Centaurs** or **Slaughtaurs** when they raise their shields; they become completely invulnerable and reflect your shots back at you.
+- Save **Krater of Might** artifacts (restores 200 Blue + 200 Green Mana) for assembling and firing your 4th ultimate weapon (`Quietus`, `Wraithverge`, or `Bloodscourge`).
+- Keep **Boots of Speed** and **Icons of the Defender** (invulnerability) ready for boss fights against the **Death Wyvern**, **Heresiarch**, and **Korax**.
+- Watch out for **Stalkers** in swamp water—their green projectiles deal heavy damage, so blast them with ranged magic before wading in.
+- If lost in a hub (e.g., *Seven Portals* or *Shadow Wood*), revisit the central hub map and check which stone doors now have glowing symbols lit above them.

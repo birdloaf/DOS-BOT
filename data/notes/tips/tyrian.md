@@ -1,0 +1,11 @@
+- **Upgrade your Generator first!** Even the strongest front/rear weapons will stall and stop firing if your Generator cannot sustain their energy drain.
+- **Front + Rear Weapon Synergy:** Pair a focused forward weapon (like **Pulse Cannon** or **Vulcan**) with a wide-angle or homing rear weapon (like **Guided Bombs** or **Protron**) to cover blind spots.
+- **Hold Fire vs. Tap Fire:** Many weapons (such as **Sonic Wave** and **Mega Cannon**) feature **Charge Shots**—stop firing for 1.5 seconds until your ship glows, then release for a massive piercing beam!
+- **Twiddle / Secret Moves (Joystick/Keyboard Combos):** Inputting classic fighting-game motions (e.g., `Down, Down-Right, Right + Fire` or `Left, Right, Down + Fire`) unleashes special energy-consuming super-attacks!
+- Destroy **asteroid clusters and enemy formations completely** (`100%` wave kill) to trigger bonus crystal drops and high-value data cubes.
+- Read every **Data Cube** collected during missions—many reveal secret warp paths to hidden bonus levels packed with upgrade credits!
+- Invest in **Shields** over heavy Armor: Shields recharge continuously between enemy waves, whereas Armor requires picking up rare repair pods.
+- Use **Sidekicks** (left and right wing pods) with **homing missiles or plasma beams**—sidekicks run on their own independent ammo/energy pools without draining your main Generator!
+- In **Arcade Mode**, grab purple/gold weapon bubbles aggressively to level up your current gun up to **Level 11** (`Power Level 11` turns standard guns into screen-filling monsters).
+- Keep your ship near the **lower-third** of the screen during bullet-hell boss phases so bullet spreads widen before reaching your hitbox.
+- Replay earlier planets in Full Game mode if short on credits before tackling Episode 3 and Episode 4 bosses.

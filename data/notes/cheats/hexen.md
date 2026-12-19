@@ -1,0 +1,22 @@
+Cheat Codes (Type during gameplay):
+- `SATAN` — Toggle God Mode (invulnerability)
+- `NRA` — All 4 class weapons, full mana (Blue & Green), and +25 Armor
+- `CLUBMED` — Restore health to 100%
+- `LOCKSMITH` — Grant all 11 keys (Steel, Cave, Axe, Fire, Emerald, Dungeon, Silver, Rusted, Horn, Swamp, Castle)
+- `INDIANA` — Grant 25 of every artifact in the game
+- `CASPER` — Toggle No Clipping (walk through walls)
+- `BUTCHER` — Kill all monsters on the current map
+- `VISIT<01-31>` — Warp to map number `01`–`31`
+- `MAPSCO` — Automap toggle (1st: full map; 2nd: full map + entities; 3rd: normal)
+- `DELIVERANCE` — Morph player into a pig
+- `SHADOWCASTER<0-2>` — Change player class on the fly (`0`=Fighter, `1`=Cleric, `2`=Mage)
+- `INIT` — Restart current level
+- `WHERE` — Display current map name and coordinates
+- `NOISE` / `TICKER` — Toggle sound debug info / frame tick counter
+- `CONAN` — Troll cheat: strips all weapons and ammo
+- `IDDQD` / `IDKFA` — Troll cheats: `IDDQD` kills you; `IDKFA` strips weapons
+---
+Command-Line Parameters (`HEXEN.EXE`):
+- `-warp <1-31>` — Warp to map number
+- `-skill <1-5>` — Set difficulty (1–5)
+- `-class <0-2>` — Preselect Fighter (`0`), Cleric (`1`), or Mage (`2`)

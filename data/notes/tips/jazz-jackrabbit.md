@@ -1,0 +1,10 @@
+- **Hold `Jump` (`Spacebar` / `Ctrl`)** to hover briefly with Jazz's ears, giving you precise mid-air control over tricky platform landings.
+- **Shoot every red/yellow monitor screen** you pass—monitors contain **Rapid Fire**, **Shields**, **1-Ups**, **Hoverboards**, and **Warp TVs**!
+- **Super Jump Pads (Springs):** Hold `Up Arrow` right as you bounce off a spring pad to launch significantly higher into hidden upper-level shortcuts.
+- **Save RF Missiles and TNT** for mini-bosses and armored turtles; use your unlimited standard **Blaster** for basic lizards and insects.
+- **Collect Gems and Carrots** aggressively: every 100 items grants an Extra Life, and carrots restore lost health shields.
+- **Bonus 3D Stages:** Collect the giant glowing **Red Gem** hidden in normal levels (or achieve high completion %) to enter the 3D pseudo-Mode-7 gem-collecting bonus stages for extra lives.
+- **Speedrun Momentum:** Jazz builds top running speed after 1.5 seconds of unbroken sprinting—use slopes and speed tubes to launch over entire enemy formations.
+- **Turtle Shell Kick:** Stomp or shoot a turtle until it retreats into its shell, then touch or shoot the shell to launch it across the floor as a bowling ball that wipes out enemies ahead.
+- Watch out for **spike pits and crushing pistons** in industrial worlds like *Technoir* and *Scraparap*—tap forward gently rather than sprinting blindly.
+- Always check **underneath starting platforms and behind waterfalls** for hidden 1-Up monitors and weapon caches.

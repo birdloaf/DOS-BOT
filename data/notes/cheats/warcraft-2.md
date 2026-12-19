@@ -1,0 +1,12 @@
+Cheat Codes (Press `Enter` to open chat box, type code, press `Enter`):
+- `IT IS A GOOD DAY TO DIE` — God Mode (units invincible and deal 255 damage per hit)
+- `GLITTERING PRIZES` — Grants **+10,000 Gold**, **+5,000 Lumber**, and **+5,000 Oil** to all players
+- `VALDEZ` — Grants **+5,000 Oil** only
+- `ON SCREEN` — Reveals entire map and removes Fog of War
+- `MAKE IT SO` — Speeds up building construction, unit training, and research dramatically
+- `HATCHET` — Chop down trees in 1 hit (2 hits in expansion)
+- `EVERY LITTLE THING SHE DOES` — Grants all Mage/Death Knight spells and infinite Mana
+- `DECK ME OUT` — Upgrades all weapon, armor, and ship technologies to maximum
+- `UNITE THE CLANS` — Instant mission victory | `YOU PITIFUL WORM` — Instant mission defeat
+- `TIGERLILY` — Enables level warp codes (`HUMAN<1-14>` or `ORC<1-14>`, e.g., `ORC12`)
+- `DISCO` — Plays hidden "I'm a Medieval Man" song | `NOGLUES` — Disables magical traps

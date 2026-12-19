@@ -1,0 +1,10 @@
+- **Approach `Loops` and `Corkscrews` Dead-Center at `140–170 mph`:** Hitting a vertical loop off-center or too slowly (`< 120 mph`) causes your car to fall off the top of the track and crash!
+- **Brake Gently Before `Jump Ramps` Over Water/Chasms:** Launching off a steep jump at `220 mph` in the IndyCar often overshoots the landing ramp completely—lift off the throttle slightly (`160–180 mph`) so you land cleanly on the sloped down-ramp!
+- **Use `Manual Transmission (A / Z)` on Steep Banking & Slalom Sections:** Holding 3rd or 4th gear through tight slaloms keeps engine RPMs in the sweet spot without sluggish automatic upshifts.
+- **Cut Grass Corners Carefully (`LM002` vs. Sports Cars):** While sports cars spin out on grass, cutting the inside apex of wide paved corners by half a car-width shaves crucial tenths off opponent records.
+- **Beat `Skid Vicious` (Hardest AI Opponent) on Technical Tracks:** Skid Vicious drives the Melange IndyCar at insane speeds on straightaways, but brakes overly cautiously before **Corkscrews, Bridges, and Slaloms**—pass him cleanly in technical sections!
+- **Use the `Replay → Continue Driving` Feature to Practice Tough Stunts:** Whenever you crash on a tricky corkscrew or pipe section, rewind 2 seconds in Replay mode and resume driving to master the exact entry speed!
+- **Watch `Penalty Seconds` for Missing Track Sections:** Cutting around a loop or slalom adds heavy time penalties to your finish time—always drive through the middle of every stunt obstacle!
+- **Drive Through `Tunnels` and `Elevated Bridges` Using Hood/Bumper View (`F1`):** Interior/bumper camera eliminates roof obstruction inside covered bridges and pipes.
+- **Keep Both Hands Ready on `Left/Right` Before Landing Big Jumps:** Stunts physics tilts your car slightly airborne—tap `Left` or `Right` gently the instant your tires touch down to straighten out!
+- **Build Custom Practice Tracks in the `Track Editor`:** Chain back-to-back Loops, Corkscrews, and Banked Turns in the editor to warm up before challenging top AI rivals.

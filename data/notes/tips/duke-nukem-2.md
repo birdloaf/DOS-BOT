@@ -1,0 +1,10 @@
+- Always destroy **security cameras and floating radar dishes** on every level—shooting all bonus objects earns the massive `100,000-point` end-of-level bonus!
+- **Weapon Pickup Rules:** Collecting a new weapon (`Laser`, `Flamethrower`, `Rocket Launcher`) replaces your current weapon, whereas picking up the *same* weapon refills ammo—avoid grabbing weaker guns accidentally when holding the Laser!
+- **Use the Flamethrower (`F`) downward jump:** Firing the Flamethrower straight down while jumping propels Duke upward like a mini-jetpack to reach high secret ledges!
+- **Climb pipes and ceilings** by jumping up (`Up Arrow`)—Duke hangs hand-over-hand across overhead pipes, allowing you to drop down behind turrets and shielded enemies.
+- **Shoot soda cans and turkeys** once with your blaster to turn them into **Cooked Turkeys (`+2` HP)** instead of `1 HP` raw pickups!
+- **Cloak Powerup:** Picking up the glowing Cloaking Device makes Duke completely invincible and invisible for ~20 seconds—sprint straight through laser grids and robot swarms while active.
+- Watch out for **floating mines and wall turrets**; duck (`Down Arrow`) underneath high laser beams and snipe turrets from outside their firing arc.
+- Shoot **cracked floor blocks and red explosive barrels** to blast open secret sub-rooms filled with health atoms and N-U-K-E letters.
+- Collect the floating letters **`N - U - K - E`** in exact order (`N`, then `U`, then `K`, then `E`) for a huge `100,000-point` bonus!
+- Save your game (`F1` → Save) at the beginning of every level, as Duke Nukem 2 features tough boss fights at the end of each episode.

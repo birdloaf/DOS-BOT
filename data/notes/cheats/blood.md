@@ -1,0 +1,26 @@
+Cheat Codes (Press `T` to open message prompt, then type code + `Enter`):
+- `MPKFA` — Toggle God Mode (invincibility)
+- `NOCAPINMYASS` — Toggle God Mode (alternate code)
+- `I WANNA BE LIKE KEVIN` — God Mode + all weapons + full ammo + all keys
+- `IDKFA` — All weapons, full ammo, and all keys (without God Mode)
+- `EVA GALLI` — Toggle No Clipping (walk through walls)
+- `GRISWOLD` — Full Armor (Fire, Body, Spirit at 200)
+- `BUNZ` — All weapons + Guns Akimbo powerup
+- `FORKS` — Pitchfork only + 1 HP (hardcore reset)
+- `MARIO <E> <M>` — Warp to Episode `<E>` (1–4) and Map `<M>` (1–8), e.g., `MARIO 1 4`
+- `CALGON` — Skip immediately to next level
+- `LARA CROFT` — All weapons and infinite ammo
+- `HONGKONG` — All weapons and infinite ammo (alternate)
+- `FRANKENSTEIN` — Give 100% Med-Kit
+- `STERNO` — Temporary blindness (black screen effect)
+- `CLARICE` — Give 100% Health
+- `KRUEGER` — Set player on fire (takes fire damage)
+- `MONTANA` — All items (Doctor's Bag, Diving Suit, Crystal Ball, Beast Vision, Jump Boots)
+- `KEYMASTER` — Grant all 6 keys (Skull, Eye, Fire, Dagger, Spider, Moon)
+- `ONERING` — Temporary Invisibility
+- `COUSTEAU` — 200% Health + Diving Suit
+- `VOORHEES` — Temporary Invulnerability
+- `SPIELBERG` — Record demo
+- `RATE` — Display frame rate counter
+- `GOONIES` — Reveal entire automap
+- `TEQUILA` — Toggle Guns Akimbo

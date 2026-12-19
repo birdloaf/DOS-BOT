@@ -1,0 +1,12 @@
+- **Jump Pads and Grav-Tiles** are essential—hold `Run` (`Shift`) before hitting a Jump Pad to launch across chasms and reach elevated bonus platforms.
+- **Wall-hug every suspicious wall** and listen for sliding stone sounds; ROTT levels hide vast secret rooms filled with Ankh coins (100 coins = 1 Extra Life) and Priest Porridge.
+- Never stand near **Firechutes** or **Spinning Blades**; crouch (`C` / `Down`) to slide underneath high-mounted blade traps safely.
+- **Bulletproof Armor** blocks bullet/hitscan damage from Low Guards and Lightning Guards, while **Asbestos Armor** makes you completely immune to fire traps, Firebombs, and Flamewalls!
+- Always grab **Priest Porridge** or **Monk Meal** only after taking damage, as standard food heals up to `100%` HP while **Elasto/God pickups** overcharge beyond 100%.
+- Use **Drunk Missiles** in wide outdoor courtyards—their erratic spiraling trajectories home in on clustered enemies behind cover.
+- Save **Split Missiles** (`Left/Right` or `Up/Down` toggle on fire) for hallway intersections where enemies guard both flanks.
+- Against **Triad Enforcers** (mini-bosses with chainguns/rockets), peek out from behind pillars, fire a **Heatseeker**, and duck back immediately.
+- Destroy **GADs (Floating Platforms)** only *after* using them to collect overhead Ankh coins and secret ledges.
+- Watch out for **Lightning Guards**—they can feign death and get back up to shoot you in the back!
+- Use the **Excalibat** secondary/charged blast in crowded rooms to obliterate every enemy on screen simultaneously.
+- Against **El Oscuro** (final boss), destroy all egg pods immediately so they don't hatch into lethal **Larva** that drain your health on contact.

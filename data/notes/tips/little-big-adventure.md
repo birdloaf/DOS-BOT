@@ -1,0 +1,10 @@
+- **Switch Behavior Stances Constantly (`F1`–`F4`):** Use **Normal (`F1`)** to search bins and talk, **Athletic (`F2`)** to sprint and jump gaps, **Aggressive (`F3`)** to brawl, and **Discreet (`F4`)** to sneak unseen behind Clone patrols!
+- **Search Every Trash Can, Crate, Cupboard, and Plant:** Nearly every container holds **Hearts (Health), Magic vials, Kashes (Money), or Clover Leaves**—always search rooms thoroughly!
+- **Buy `Clover Boxes` Whenever You Find One:** Clover Leaves act as automatic full-health resurrections when Twinsen dies—carrying 5–10 Clovers makes late-game dungeons much more forgiving.
+- **Upgrade Your `Tunic` and `Magic Level` Through the Story:** Reaching **Yellow, Green, Red, and Fire Magic** increases your Magic Ball bounce count and allows you to open sealed **Meca-Penguin** and runic doors!
+- **Use the `Meca-Penguin` to Distract Guards & Blow Up Cracked Walls:** Wind up a Meca-Penguin (`Use` in inventory)—it waddles forward in a straight line and explodes on contact, blasting open cracked walls and eliminating tough guards safely!
+- **Never Run Directly Into `Grobo Clones` or `Yellow Armored Soldiers`:** Use **Discreet stance (`F4`)** to sneak behind them, or throw your **Magic Ball** from around a corner so it ricochets off walls into their backs!
+- **Consult Your `3D Holomap (H)` Whenever Lost:** Flashing arrows on the Holomap mark your exact quest destinations across all islands of Twinsun.
+- **Use the `Sabre` in Close Quarters Once Unlocked:** The Magic Sabre (`Aggressive stance`) slices through heavy armor and shielded enemies much faster than throwing the Magic Ball at point-blank range.
+- **Talk to Every Citizen in `Normal Stance`:** NPCs regularly give ferry tickets, Dino-Fly whistles, and quest hints when spoken to peacefully.
+- **Save Manually (`Esc` → Save) Before Entering Military Bases:** LBA auto-saves on room transitions, so keeping a manual backup save before infiltrating FunFrock's Headquarters prevents getting trapped low on health!

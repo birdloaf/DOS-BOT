@@ -1,0 +1,10 @@
+- **Always Search (`s` Key 4–5 Times) at Dead-End Rooms:** If a dungeon floor seems to have no staircase down (`>`), walk along the walls of dead-end rooms and press `s` repeatedly—hidden doors reveal the rest of the floor!
+- **Fight Monsters in `1-Tile Wide Doorways / Corridors`:** Never fight multiple monsters in an open room; retreat into a narrow hallway so enemies can only attack you one at a time!
+- **Never Quaff Unknown `Potions` or Read Unknown `Scrolls` Mid-Combat:** Wait until you reach the **Staircase (`>`)** on a cleared floor before testing unidentified potions/scrolls—if you drink a **Potion of Paralysis, Blindness, or Poison**, you are safe on an empty floor!
+- **Save `Scrolls of Identify` for `Rings` and `Wands`:** Potions and scrolls can be tested safely at stairs, whereas cursed rings (`Ring of Aggravate Monster` or `Teleportation`) cannot be removed without a **Scroll of Remove Curse**!
+- **Keep at Least `1–2 Rations of Food` in Reserve:** Don't eat food the instant `"You are starting to feel hungry"` appears—wait until `"You are feeling weak"` (`~150` turns later) to maximize nutrition efficiency!
+- **Watch Out for `Aquators / Rust Monsters`:** Take off (`T`) metal armor (`Plate Mail, Chain Mail, Banded Mail`) before fighting Rust Monsters, or they will permanently corrode your AC down to zero!
+- **Use `Scare Monster` Scrolls on Tough Floors:** Dropping a **Scroll of Scare Monster** onto the floor tile beneath you prevents every monster in the game from stepping onto your square to melee you!
+- **Respect `Vampires`, `Wraiths`, and `Trolls` on Deep Floors (`Levels 15–26`):** Wraiths permanently drain Experience Levels on hit—blast them from afar with **Wands of Fire, Lightning, or Magic Missile** instead of trading melee blows!
+- **Hold Your `Bow + Arrows` (`Wield Bow`, then `t` Arrow):** Throwing Arrows while wielding a Bow multiplies damage and accuracy drastically compared to throwing them by hand.
+- **Grab the `Amulet of Yendor` on `Level 26+` and Climb Back Up (`<`):** Once you pick up the Amulet of Yendor, ascend all the way back up past Level 1 to win the game!

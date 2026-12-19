@@ -1,0 +1,10 @@
+- **Train 4–5 Peasants / Peons Immediately:** Never stop training workers until you have 5–6 harvesting Gold and 3–4 chopping Lumber—economy wins every mission in the first 3 minutes.
+- **Build Farms Ahead of Supply Cap:** Queue a new Farm whenever you are within 2 food of your supply limit so unit production never stalls.
+- **Wall Off Base Entrances with Farms & Barracks:** Arrange Farms and Barracks to leave only a narrow 1-tile chokepoint guarded by **Guard/Cannon Towers** and **Archers/Troll Axethrowers**.
+- **Rush Tier-2 Keep/Stronghold & Blacksmith Upgrades:** Upgraded armor and weapon damage (`+2/+4`) allow identical Footmen/Grunts to slaughter un-upgraded enemy squads.
+- **Bloodlust (Ogre-Magi) & Paladin Healing:** In Tides of Darkness, **Ogre-Magi with Bloodlust** (`doubles attack speed and damage!`) paired with **Death Knights (`Death and Decay`)** overwhelm Human armies, while Human **Paladins** heal front-line Knights continuously.
+- **Use Sappers / Demolition Squads Strategically:** Detonate Goblin Sappers or Dwarven Demolition Squads against clustered enemy **Cannon Towers, Town Halls, or tight infantry blobs** for instant massive splash damage.
+- **Control the Seas with Juggernauts / Battleships + Submarines:** Build 2–3 Shipyards early on naval maps; pair **Gnomish Flying Machines / Goblin Zeppelins** with **Submarines/Giant Turtles** to spot and sink enemy fleets unseen!
+- **Shift-Click Waypoints & Control Groups (`Ctrl + 1–9`):** Assign melee front-liners to `Ctrl + 1`, ranged/casters to `Ctrl + 2`, and siege Catapults/Ballistas to `Ctrl + 3` for clean micro.
+- **Protect Siege Catapults / Ballistas:** Keep 2 melee units on `Stand Ground` directly in front of your Ballistas/Catapults so enemy Knights cannot dive onto them.
+- **Never Attack-Move into Fog Without Scouts:** Send a cheap Zeppelin/Flying Machine ahead to reveal enemy Cannon Towers before committing your main army.

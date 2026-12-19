@@ -1,0 +1,10 @@
+- **Connect Two Large Cities with Express Passenger/Mail First:** Start your first double-track line between two large cities on flat terrain (e.g., New York–Philadelphia or London–Birmingham) to generate immediate high-margin cash flow.
+- **Avoid Steep Grades (`> 2%`) and Sharp 90-Degree Turns:** Locomotives slow to a crawl on steep hills and sharp curves; route around mountains or build single-tile bridges/tunnels to maintain high average speed.
+- **Build Switchyards & Roundhouses at Major Hubs:** A **Roundhouse** repairs locomotives automatically on arrival, preventing costly breakdowns in the middle of single-track bottlenecks.
+- **Signal Every Single-Track Passing Siding Properly:** On single-track lines, build 2-tile passing loops every few screens with **One-Way Signals** so opposing trains pass smoothly without head-on gridlock.
+- **Buy Industries Along Your Route When Rich:** Purchasing a **Steel Mill, Textile Mill, or Refinery** that your own trains supply lets you capture both the freight revenue *and* the factory's manufacturing profit!
+- **Upgrade Locomotives Strategically:** Switch to the **Consolidation** for heavy freight (Coal, Iron, Steel) and the **American / Mogul / Pacific** for fast Passenger and Mail express trains.
+- **Watch the Economy Cycle (`Boom → Normal → Recession → Panic`):** Expand aggressively during **Recessions** when construction costs drop by 50% and interest rates plummet, then reap massive revenues during the next **Boom**!
+- **Use Priority Orders (`Wait Until Full` vs. `Express`):** Set heavy freight trains to **Wait for Full Load** at mines/farms, while keeping Passenger/Mail trains on **Express (No Wait)** so cargo never spoils.
+- **Block AI Competitors at Key Mountain Passes & River Crossings:** Lay a single track tile or build a cheap station at narrow bottlenecks early to deny rival railroads access to rich regions.
+- **Rate Wars Are Expensive:** Avoid building stations directly overlapping an AI railroad's station unless you have double their cash reserves to survive a rate war.

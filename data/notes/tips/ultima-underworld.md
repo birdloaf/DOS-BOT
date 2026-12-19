@@ -1,0 +1,10 @@
+- **Collect Every `Rune Stone` and Put Them in Your `Rune Bag`:** You cannot cast spells without the corresponding Runes (`In, Mani, Lor, Por, Vas, Flam`, etc.) inside your Rune Bag!
+- **Always Carry `2–3 Lit Torches` and `Oil Flasks`:** Pitch-black cavern levels are impossible to navigate without light—cast **Light (`In Lor`)** (`Circle 1`) as soon as you find `In` and `Lor` runes to save torch slots!
+- **Hold the Attack Button (`Right-Click`) for `1.5 Seconds` Before Releasing:** Tapping attacks deals weak grazing hits; holding the mouse button until your weapon reaches maximum wind-up triples damage and penetrates armor!
+- **Write Notes Directly on Your `Automap`:** Click anywhere on your parchment Automap to type custom labels (`"Locked Door"`, `"Ankh Shrine"`, `"Gold Key Here"`) so you never forget backtracking spots across the 8 Abyss levels!
+- **Trade with `Lizardmen` and `Goblins` Instead of Fighting Everyone:** Many subterranean tribes are peaceful or tradable—learn the **Lizardman language** (`Bica = Yes, Un = No, Sek = Food`) from captives to gain safe passage and rare items!
+- **Eat Food & Sleep (`Campfire / Bedroll`) Regularly:** Resting restores both Health and Mana, while eating fish, mushrooms, and meat prevents starvation penalties.
+- **Use `Levitate (Uus Por)` and `Fly (Vas Uus Por)` Over Lava & Pit Traps:** Flying spells let you cross fatal lava lakes on Levels 4–7 and reach floating treasure platforms effortlessly.
+- **Repair Your Weapons & Armor with `Anvils` or `Ironwrought`:** Damaged swords and shields lose effectiveness and break permanently—use **Repair** (`Im` mantra) or visit mountain dwarves to maintain gear.
+- **Plant Your `Moonstone` Near a Central Shrine, Then Cast `Gate Travel (Vas Rel Por)`:** Drop the Moonstone at a convenient base camp so you can warp back to drop off heavy loot from anywhere in the Abyss!
+- **Keep `Curing Potions` or `An Nox` Ready for Giant Spiders & Lurkers:** Poison drains HP relentlessly—neutralize poison immediately before resting.

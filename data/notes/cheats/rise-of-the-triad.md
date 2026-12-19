@@ -1,0 +1,23 @@
+Cheat Codes (Type `DIPSTICK` first to enable cheats, then enter codes):
+- `DIPSTICK` — Enable/disable cheat system
+- `CHOJIN` — God Mode + all weapons with infinite ammo
+- `SLACKER` — All keys (Gold, Silver, Iron, Oscuro)
+- `GOTO` — Warp to any level (`01`–`32`)
+- `GOOBERS` — Restart current level
+- `WHICH` — Display current level number and name
+- `FLYBOY` — Toggle Mercury Mode (flight)
+- `BOING` — Toggle Elasto Mode (low-gravity bouncing)
+- `BADTRIP` — Toggle Shrooms Mode (psychedelic screen distortion)
+- `GOGATES` — Exit immediately to DOS
+- `WOOF` — Dog Mode (turns player into a dog with bark/bite attacks and immune to low traps)
+- `GOARCH` — Exit current level immediately
+- `PANIC` — Reset to 100% health, normal mode, and standard pistol
+- `VANILLA` — Give Bazooka | `HOTTIMES` — Give Heatseeker | `BOOZE` — Give Drunk Missile
+- `FIREBOMB` — Give Firebomb | `BONES` — Give Flamewall | `SEEYA` — Give Hand of God
+- `SPLIT` — Give Split Missile | `KESOFUN` — Give Excalibat | `HOMERUN` — Give Dark Staff
+- `CARTMAN` — Toggle God Mode only
+- `LONDON` — Reveal full automap (no fog) | `NODNOL` — Re-enable map fog
+- `SHOOTME` — Bullet-proof vest | `BURNME` — Asbestos armor | `LUNGDUNG` — Gas mask
+- `SIXTOYS` — Give all keys + bullet-proof vest + asbestos armor + gas mask
+- `HUNTPACK` — Give bullet-proof vest + all keys + Heatseeker
+- `DIMON` / `DIMOFF` — Toggle light diminishing | `RIDE` — Toggle Missile Cam | `86ME` — Kill player

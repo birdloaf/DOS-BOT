@@ -1,0 +1,13 @@
+- **Choose Your Path Wisely at Barnett College / Monte Carlo:**
+  - Pick **Team Path** for the richest story and hilarious Indy + Sophia banter.
+  - Pick **Wits Path** if you love solo puzzle-solving without fistfights.
+  - Pick **Fists Path** if you want action-heavy boxing and stealth sequences.
+- **Inspect `Plato's Lost Dialogue` Immediately:** Read every page carefully—it tells you the exact planetary alignment (`Sunstone, Moonstone, Worldstone`) needed for every Atlantis doorway!
+- **Use `Orichalcum Beads` Sparingly:** Orichalcum beads are rare and power both Atlantean machinery and the **Lost Dialogue's** compass/detector—collect every bead in Tikal, Crete, and the submarine!
+- **Win the `Seance` in Monte Carlo (Team Path):** Have Sophia distract Trottier while Indy slips behind the curtain wearing the **Bed Sheet** and **Flashlight** to steal the **Sunstone**!
+- **Outsmart the Nazi `Submarine` Crew:** Cut the **Submarine's Dive Controls** or jam the **Torpedo Hatch** with the **Wrench/Broom**, and use the **Intercom** to send the crew to the wrong deck!
+- **Solve the `Crete Labyrinth` Using the `Surveyor's Transit`:** Align the **Transit** with the two stone horns on the hill outside Knossos to pinpoint the exact entrance to the Minotaur's labyrinth.
+- **Craft the `Atlantean Robot / Sentry`:** Inside Atlantis's outer ring, insert **Bronze Spoked Wheels**, **Hinges**, and an **Orichalcum Bead** into the dormant stone colossus to smash open the inner citadel gates!
+- **Save Before the Final `Colossus / God Machine` Dialogue:** At the climax in central Atlantis, choose dialogue options that trick **Kerner and Ubermann** into stepping onto the God Machine platform first!
+- **Use the `Whip` (`Use Whip` on high ledges/hooks):** Indy's whip pulls distant levers, disarms guards, and swings across lava chasms inside Atlantis.
+- **Keep `IQ Points` High by Solving Puzzles Multiple Ways:** Finding alternate solutions across replays builds your cumulative **Indy Quotient (IQ)** score up to `1,000` points!

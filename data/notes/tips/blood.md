@@ -1,0 +1,12 @@
+- Master the **Flare Gun (`2`)**: landing 2–3 flares on Cultists or Zombies sets them on fire, causing them to panic, stop shooting, and burn to death after a few seconds.
+- Use the **Pitchfork (`1`)** on lone Zombies—aim slightly upward and tap-fire into their heads to save valuable shotgun shells and dynamite.
+- Always cook **Dynamite Bundles (`6`)** briefly before throwing around corners, or use secondary fire (`Alt-Fire`) to drop proximity/remote-detonated charges for incoming mobs.
+- **Axe Zombies** get back up multiple times unless you gib them with explosives, fire, or a point-blank **Sawed-Off Shotgun (`3`)** secondary blast (fires both barrels at once).
+- Against **Cultists and Fanatics**, break line-of-sight immediately when you hear their chant—they use hitscan Tommy Guns and Shotguns with deadly accuracy.
+- Use the **Spray Can (`7`)** secondary fire to throw a makeshift **Molotov Cocktail** that blankets doorways in persistent flames.
+- Collect **Life Essences** dropped by killed enemies (`+20` HP, can overcharge up to `200` HP) and **Doctor's Bags** (`100` portable healing points activated on demand).
+- Destroy **Gargoyles** using the **Tommy Gun (`4`)** or **Tesla Cannon (`9`)** while circle-strafing to dodge their bone projectiles.
+- Look for **cracked walls, fireplaces, bookshelves, and underwater tunnels**—Blood packs every level with Super Secrets containing Guns Akimbo and Life Seeds.
+- Grab **Guns Akimbo** right before tough arenas to double-wield Sawed-Off Shotguns, Tommy Guns, or Flare Guns for insane burst damage.
+- Use the **Voodoo Doll (`0`)** against fast or airborne enemies—it hits any target in your crosshair instantaneously regardless of range or movement speed.
+- Watch out for **Choking Hands**; rapidly tap the `Use` key (`Spacebar`) to shake them off before they strangle your health bar.

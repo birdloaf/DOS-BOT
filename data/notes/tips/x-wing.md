@@ -1,0 +1,10 @@
+- **Transfer Laser Energy to Shields (`'` Key) Before Every Dogfight:** X-Wings, Y-Wings, and B-Wings rely heavily on overcharged shields (`200%` capacity)—fill your shields before reaching the first waypoint!
+- **Switch to `Quad-Linked Lasers (X Key)` for One-Shot Kills:** An X-Wing's 4 wingtip lasers linked together destroy unshielded **TIE Fighters** and **TIE Interceptors** in a single clean burst!
+- **Use the `A-Wing` for Interception & Space Superiority:** The A-Wing is the fastest, most agile Rebel fighter—set Lasers to `100%`, Shields to `0%` (after pre-charging), and out-turn every Imperial craft in the sky!
+- **Shoot Down Incoming `Proton Torpedoes` and `Concussion Missiles`:** Press `R` or `E` when the missile warning tone blares, align the incoming warhead in your sights, and fire rapid single lasers to detonate it safely!
+- **Destroy `TIE Bombers` Before Anything Else on Escort Missions:** TIE Bombers ignore fighters and fire heavy rockets straight at your Rebel frigates and transports—intercept them first!
+- **Use `Y-Wing` Ion Cannons to Capture Imperial Shuttles:** Strip a target transport's shields with lasers, then switch to **Ion Cannons (`W`)** until its hull turns blue/disabled so your boarding shuttle can dock!
+- **Aim for the `Shield Generators` on Imperial Star Destroyers:** Fly skimming passes along the Star Destroyer's superstructure (`evasive barrel rolls!`) and fire linked Proton Torpedoes at the two spherical bridge domes to strip its shields!
+- **Conserve `Proton Torpedoes` for Capital Ships & Turrets:** Never waste torpedoes on nimble TIE Interceptors—save them for Corvettes, Frigates, and Death Star surface turrets.
+- **Use `Shift + A` (`Match Target Speed`)** when attacking slow freighters or turrets so you get maximum time on target per pass.
+- **Re-arm & Repair at `Support Shuttles` When Available:** On longer Tour of Duty missions, fly close to friendly repair/rearm shuttles to replenish spent torpedoes and damaged hull plates.

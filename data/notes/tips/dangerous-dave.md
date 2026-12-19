@@ -1,0 +1,10 @@
+- **Tap the Jetpack (`Alt`) in short pulses** rather than leaving it continuously on—Dave only consumes fuel while the jetpack is toggled active, so switching it off while falling doubles your total flight distance!
+- **Always grab the Trophy (`Cup`) first** on every single level; the exit door will never open until the flashing golden Trophy is collected (`"Go thru the door!"`).
+- **Stand on tree branches and high ledges** to bait **Purple Spiders and Flying Monsters** into predictable patrol loops before jumping across.
+- **Fire your Gun (`Ctrl`)** from across gaps to clear patrolling enemies on narrow platforms before attempting risky jumps.
+- **Watch out for Fire, Water, and Purple Weeds:** Touching even a single pixel of fire, water, or spiky purple vines is an instant one-hit death!
+- **Extra Lives Every 20,000 Points:** Prioritize collecting **Blue Rings (`200` pts)**, **Crowns (`300` pts)**, and **Wands (`500` pts)** to build a large reserve of lives for Levels 7–10.
+- **Jump Momentum Control:** Dave cannot change horizontal direction mid-jump once airborne unless using the Jetpack—always ensure you are moving left or right *before* pressing `Up Arrow`.
+- **Level 4 & Level 6 Dark/Tight Corridors:** Drop straight down shafts carefully so you don't fall onto fire pits hidden off-screen below.
+- **Use the three built-in Secret Warp Zones** (Levels 1, 5, and 8) if you want to skip brutal mid-game stages and stockpile extra lives early.
+- **Level 10 Final Gauntlet:** Conserve your Jetpack fuel specifically for the final vertical climb past the fire-breathing monsters near the final Trophy.

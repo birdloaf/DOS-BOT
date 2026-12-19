@@ -1,0 +1,10 @@
+- **Control Your `Jump Height` via `Forward Speed`:** In Skyroads, higher forward velocity produces much longer and higher jumps—accelerate to top speed before wide chasms, and brake slightly before low overhead tunnels!
+- **Never Steer on `Light Blue (Ice)` Tiles:** Ice tiles have zero friction; align your ship straight *before* landing on ice, or jump immediately (`Spacebar`) upon touching ice to steer in mid-air!
+- **Line Up Your Trajectory While Airborne:** Your ship retains full left/right steering authority while jumping—use mid-air adjustments to thread narrow 1-tile landing strips!
+- **Always Hit `Glowing Light-Green (Refill)` Tiles:** Even if your Fuel and Oxygen look half-full, touching a glowing refill tile restores both bars to `100%`—skipping one often leaves you stranded just before the finish tunnel!
+- **Check `Planet Gravity` Before Jumping:** Different worlds have dramatically different gravity (low-gravity moon roads launch you high into ceiling blocks, while high-gravity worlds require maximum speed for simple gaps).
+- **Use `Red/Brown (Deceleration)` Pads Before Tight S-Curves:** Don't fight deceleration pads unless rushing a timer—they slow you down to safe maneuvering speed right before tricky narrow bridges.
+- **Jump *Over* `Green Boost Pads` If Approaching a Cliff:** Hitting a bright green Boost Pad right before a sharp turn or short platform often launches you straight off the road!
+- **Scrape the Top Edge of `Dark Blue Tunnel Blocks` Safely:** Hitting the vertical front face of a dark blue block destroys your ship, whereas landing on top of the block lets you drive across its roof!
+- **Time `Lava / Red-Hot Tile` Jumps Early:** Press `Spacebar` 1 tile *before* touching red lava blocks—waiting until the exact edge often clips your rear thruster on the lava!
+- **Memorize `World 9` and `World 10` Rhythm Patterns:** The final worlds chain rapid Boost → Ice → Jump sequences—tap `Esc` to restart instantly and build muscle memory beat-by-beat.

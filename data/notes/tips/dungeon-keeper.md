@@ -1,0 +1,10 @@
+- **Dig Straight Toward `Gold Seams` and `Gem Faces` First:** Gem tiles provide an **infinite gold source** once uncovered—place a Treasure Room nearby and drop 6–8 Imps on it for unlimited wealth!
+- **Build Large `5x5` Square Rooms:** Rooms function far more efficiently as `5x5` squares rather than narrow hallways; build `5x5` **Lairs, Hatcheries, Training Rooms, and Libraries** early.
+- **Slap Your Imps (`Right-Click`) to Double Their Work Speed:** Slapping Imps costs negligible HP and makes them dig gold, claim tiles, and fortify walls twice as fast!
+- **Reinforce All Perimeter Walls Immediately:** Imps automatically fortify claimed walls; fortified walls prevent enemy Keepers from tunneling into your dungeon unexpectedly.
+- **Build `Torture Chambers` to Convert Enemy Heroes & Creatures:** Drop captured enemy **Fairies, Samurai, Monks, and Mistresses** into your Torture Chamber (keep a Healing spell ready so they don't die!) to recruit elite enemy units into your own army!
+- **Never Keep `Horned Reapers` Near Weak Creatures:** Horned Reapers have hair-trigger tempers and will slaughter your own Imps and Warlocks—lock a Reaper in his own private Lair, Hatchery, and Training Room behind a locked door until battle!
+- **Drop Creatures Directly into Combat (`Hand of Evil`):** Pick up your highest-level Dragons, Bile Demons, and Mistresses and drop them straight onto the enemy Dungeon Heart rather than letting them walk slowly!
+- **Use `Call to Arms` Flag (`Spell`) to Focus Fire:** Place the Call to Arms banner right on top of the enemy Dungeon Heart so every creature ignores distractions and destroys the objective.
+- **Train `Warlocks` in the Library Until All Spells Are Unlocked:** Assign 4–5 Warlocks to a large Library immediately so you unlock **Heal, Lightning, Speed, and Destroy Walls** well before the enemy Keeper.
+- **Bridge Lava & Water Pools with `Wooden Bridges`:** Use bridges to flank enemy dungeons from behind, then **sell the bridge tiles** afterward so enemies cannot counter-attack across!

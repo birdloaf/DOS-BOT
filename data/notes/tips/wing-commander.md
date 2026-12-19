@@ -1,0 +1,10 @@
+- **Never Fly Straight Behind a Kilrathi Fighter:** Kilrathi pilots (`Dralthi, Salthi, Krant, Gratha`) frequently cut speed or deploy rear turrets—approach at an angle (`lead pursuit`) and aim slightly ahead of the target reticle!
+- **Pulse Your `Afterburner (Tab)` in 1-Second Taps:** Holding Afterburner drains your entire fuel tank in seconds; short 1-second taps dodge incoming missiles and close distance while conserving fuel for the return trip.
+- **Match Target Speed (`A` / Throttle Sync) When Tailgating:** Slowing down to match a wounded Kilrathi fighter's speed keeps your guns locked on target continuously instead of overshooting!
+- **Fire `Image-Recognition (IR)` and `Friend-or-Foe (FF)` Missiles Only After Solid Lock (`L`):** Firing before the target box turns solid red wastes missiles—save **Porcupine Mines** for fighters pursuing your six!
+- **Target `Engines` and `Shield Generators` on Capital Ships (`Ralari, Fralthi, Snakeir`):** Focus twin/quad **Mass Drivers** or **Neutron Guns** on a capital ship's rear thrusters first to cripple its speed, then finish it with **Torpedoes**!
+- **Order Your Wingman (`C` → `1: Break and Attack`) Immediately Upon Contact:** Wingmen like **Maniac, Paladin, Spirit, and Iceman** won't engage aggressively unless you issue attack orders—and order `2: Form on my Wing` before hitting Autopilot (`A`)!
+- **Protect Your Wingmen to Keep Them Alive for Later Missions:** Wingman deaths are **permanent** across the entire campaign—if a wingman calls for help (`C` → `3`), peel enemies off their tail right away!
+- **Roll (`Left/Right` + Banking) Through Asteroid Fields:** Asteroid fields shred shields and armor instantly—drop throttle to `30%` and weave carefully rather than afterburning through rocks!
+- **Land Safely on the `Tiger's Claw` Carrier:** Approach the rear landing bay at slow throttle (`150–200 kts`), align with the green landing brackets, and press `A` (Autopilot) once lined up close to the stern.
+- **Talk to Pilots in the `Bar` and `Shotglass` Between Missions:** Bar conversations reveal crucial enemy wing tactics and weak points for the upcoming sortie!

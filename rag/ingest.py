@@ -11,6 +11,10 @@ def ingest() -> int:
         return rebuild_index()
     except ValueError as e:
         raise SystemExit(str(e))
+    except Exception as e:
+        raise SystemExit(
+            f"Stopped: {e}\nProgress is saved. Start the app and the rest finishes automatically."
+        )
 
 
 if __name__ == "__main__":

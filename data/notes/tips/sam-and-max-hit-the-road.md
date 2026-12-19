@@ -1,0 +1,10 @@
+- **Use Max as an Inventory Item!** Right-click until the cursor becomes **Max's head**, then click Max onto locked doors, grumpy clerks, cables, and suspicious objects—Max solves half the puzzles by biting or smashing things!
+- **Visit Snuckey's Convenience Stores on Every Highway Leg:** Grab the **Cup of Coffee**, **Pecan Candies**, and **Bathroom Key** from Snuckey's—the hyper-caffeinated coffee is essential for waking up sluggish characters!
+- **Win the `Flashlight` and `Clam` at the Kushman Brothers' Carnival:** Play **Whack-a-Rat** (`use Max's hammer!`) to win the Flashlight, and feed **Pecan Candies + Coffee** to the world's tallest/smallest attractions to claim the Mystery Vortex magnet!
+- **Explore the `Mystery Vortex` Thoroughly:** Enter the shrinking/growing doors in the Mystery Vortex to grab the **Hair of the Bigfoot** and activate the **Laser Beam** pointing toward Frog Rock.
+- **Use the `Bigfoot Costume` at the Bumpusville Mansion:** Steal John Muir's Bigfoot toupee and Conroy Bumpus's **Bigfoot Suit** (`use the Robot Butler's remote/wire trick`) so Sam & Max can infiltrate the Bigfoot Party in disguise!
+- **Combine Weird Items in the Cardboard Box:** Combine the **Hand**, **Golf Ball Retriever**, and **Snuckey's Cup** to reach items trapped inside tight grates and pools.
+- **Solve the `Frog Rock` & `Mole Man` Totem Puzzles:** Place the **3 Mystical Artifacts** (`Bigfoot Hair`, `Pillow of Dreams`, `Vegetable shaped like John Muir`) onto Frog Rock to reveal the Bigfoot Inn location.
+- **Play the Mini-Games (`Highway Surfing` & `Car Bomb`):** While optional for the main plot, completing the mini-games unlocks hilarious dialogue and bonus animations.
+- **Talk to Everyone Using All Dialogue Icons (`Exclamation, Question, Max`):** Selecting Max's icon during conversations triggers aggressive or absurd lines that intimidate stubborn NPCs into giving up clues.
+- **Save Before Entering the Hot Tub Finale:** Mix the **4 Totem Pool Herbs/Items** in the Bigfoot Inn hot tub in the exact order revealed by the Mole Man's song!

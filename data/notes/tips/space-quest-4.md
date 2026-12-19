@@ -1,0 +1,10 @@
+- **Never Stand Still in `Ruined Xenon` (Opening Area):** Sequel Police patrols teleport in randomly every 20–30 seconds—duck behind rubble or climb into the **Tank** immediately when you hear their transporter hum!
+- **Write Down the `Time Pod Symbol Code` Before Leaving Xenon:** Look at the control panel inside the Sequel Police Time Pod and sketch the 5 symbols—you will need them later to program the Time Ripper!
+- **Save Before Climbing the `Estros` Cliff or Fighting the `Sea Slug`:** On Estros, quickly throw the **Oxygen Tank** into the Sea Slug's mouth (`throw tank at slug`) so the Latex Babes can blow it up with their laser!
+- **Earn Buckazoids at the `Galaxy Galleria` Mall:** Work at **Monolith Burger** (`pick up burger buns/lettuce/patty in exact order without dropping!`) until you earn at least `65 Buckazoids` for the **Hint Book**, **PocketPal**, and **Dress**!
+- **Buy the `Space Quest IV Hint Book` at the Software Store:** Use the **Hint Pen** on the Hint Book inside your inventory (`Look at Hint Book`)—it reveals the exact **Time Pod Symbol Code** needed to reach the Super Computer!
+- **Avoid the `Skate-O-Rama` Sequel Police Trap:** Enter the Skate-O-Rama anti-gravity arena, lure the two Sequel Police into chasing you in circles until their jetpacks run out of fuel, and loot their **Battery** and **Keycard**!
+- **Outsmart the `Ulence Flats` Time-Traveling Goons (SQ1 Era):** Walk into the 16-color monochrome bar, kick over the **Biker's Sand Speeder** outside (`Kick Bike`), and sprint back to your Time Pod while they chase you!
+- **Navigate the `Super Computer` Laser Grid (`Xenon Endgame`):** Spray the **Aerosol Can / Deodorant** or throw **Cigar Smoke** across the corridor to reveal the invisible red laser beams, then jump over them cleanly!
+- **Format the `Roger Jr.` Disk in the Super Computer:** Place the **Disk** into the central console, enter `Format` / `Brain` commands to save your son Roger Jr., and defeat **Sludge Vohaul** in the final beam battle!
+- **Save Often (`F5`) Using Rotating Slots:** Space Quest 4 is famous for hilarious, sudden deaths—save every time you enter a new screen or purchase a mall item.

@@ -1,0 +1,10 @@
+- **Pick Up Everything That Isn't Nailed Down:** Collect the **Bucket, Rope, Chicken with a Pulley, Grog Mugs, Shovel, and Map**—nearly every odd item has a clever multi-step use.
+- **Learn Every Insult Before Fighting the Sword Master:** Spend 10 minutes fighting random pirates along the forest paths of Mêlée Island until you collect at least 12–14 insults and responses.
+- **Use Multiple Grog Mugs to Carry Acidic Grog to the Jail:** Because Grog eats through pewter mugs in seconds, keep transferring the Grog into fresh mugs from your inventory as you sprint from the Scumm Bar to Otis's jail cell!
+- **Follow the Storekeeper to the Sword Master:** Pay the Storekeeper for the sword, ask him to visit the Sword Master, and quietly follow him through the forest fork (`Right, Left, Right`) without losing sight of him.
+- **Give the Idol to the Cannibals:** When captured by the Monkey Island cannibals, give them the **Banana Picker** and **Idol of Many Hands** to turn them into helpful allies who brew the **Root Beer** ghost-busting spray!
+- **Use the `Chicken with a Pulley` on Cables:** Attach the rubber chicken to the overhead cable between Monkey Island and the tiny island to zip across effortlessly.
+- **Navigate the Monkey Head Catacombs with the `Navigator's Head`:** Hold the **Head of the Navigator** in your hand inside the lava tunnels—its nose always points toward the next correct exit!
+- **Don't Waste Money on the `Treasure Map` Until Needed:** Buy the map from the Citizen of Mêlée (`100 pieces of eight`) only after winning the circus cannon stunt (`Wear the Pot as a Helmet!`).
+- **Save Before Crossing the Grog-Melting Bridge or Talking to Stan:** Use `F5` before major puzzle sequences, even though you cannot truly die in Monkey Island (except waiting 10 full minutes underwater!).
+- **Defeat LeChuck with `Root Beer`:** Spray the Ghost Pirate LeChuck with the **Root Beer** bottle inside the church on Mêlée Island—shoot the cork off first if needed!

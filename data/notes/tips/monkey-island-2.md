@@ -1,0 +1,10 @@
+- **Explore All Three Islands (`Scabb`, `Booty`, `Phatt`) Simultaneously:** Once you charter Captain Dread's ship, travel freely between islands—an item found in the Phatt Island Library solves a puzzle on Booty Island!
+- **Check Out Books from the Phatt Island Library:** Use the **Card Catalog** to borrow specific titles (*Famous Pirate Quotations*, *Disaster Recipes*, *Voodoo Lore*) that contain crucial combinations and remedies.
+- **Win the Spitting Contest with Green Spit + Foghorn:** Mix the **Blue and Yellow drinks** from the Bloody Lip Bar, blow the **Ship's Horn** to distract the Spitting Master, move the flags forward, and spit when the wind scarf blows outward.
+- **Steal the Map Piece from the Mansion on Booty Island:** Swap the **Dog** for the **Cane/Stick** or use the **Sleeping Powder** from the Voodoo Lady's hut in the guard dog's stew to sneak upstairs!
+- **Win Kate Capsize's Glass-Bottom Boat:** Tear down Kate's wanted poster, paste **your own face** onto the bounty board, and get her arrested so you can claim the **Near-Grog** and **Map Piece** from her confiscated belongings!
+- **Use the `Monkey Wrench` Literally:** Catch the **Monkey** at the waterfall pump on Booty Island by trading the **Banana**, then use the Monkey as a literal "monkey wrench" on the waterfall shut-off valve!
+- **Match the Skeleton Bone Dance Verse:** Write down the exact 4-verse lyric sung by your parents' skeletons in Guybrush's dream (`Head, Ribs, Hip, Leg` bone animals) to open the matching crypt on Scabb Island.
+- **Escape LeChuck's Acid Trap with the `Straw` and `Spit`:** Use your **Crazy Straw** to drink the green cocktail, then spit onto the **Candle** to extinguish the fuse and plunge the room into darkness!
+- **Build the `LeChuck Voodoo Doll` in Dinky Island's Tunnels:** Collect the **Used Tissue, Balloon, Skeleton Bone, and Voodoo Bag** from the underground rooms, combine them, and stick the **Pins** into the doll when LeChuck appears!
+- **Examine Every Background Detail:** Many key items (like the **Saw**, **Bucket**, and **Telescope**) blend seamlessly into pirate ships and swamp huts—hover your cursor over every room carefully.

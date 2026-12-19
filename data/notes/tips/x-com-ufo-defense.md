@@ -1,0 +1,10 @@
+- **Build Your First Base in Central Europe or North America:** Europe/North America provide the highest monthly council funding coverage; immediately build a **Second Radar**, **General Stores**, **Living Quarters**, and **Alien Containment** on Day 1.
+- **Rush Laser Rifles & Personal Armor Immediately:** Laser Rifles have **unlimited ammo** (eliminating clip logistics on missions!), high accuracy, and zero Elerium cost.
+- **Never Step Out of the Skyranger on Turn 1:** End Turn 1 immediately inside the transport so aliens spend their Time Units moving; on Turn 2, toss a **Smoke Grenade** down the ramp before disembarking!
+- **Always Keep 35%–40% Time Units Reserved for Reaction Fire:** Soldiers with unspent Time Units and high Reactions automatically shoot aliens that walk into their sight during the alien turn!
+- **Use High-Explosive (HE) Packs & Rocket Launchers to Breach Walls:** Instead of walking through narrow UFO doors where aliens camp with reaction fire, blow a hole straight through the side wall or roof!
+- **Night Missions = Flare Discipline:** Avoid night landings early on if possible; when forced to fight at night, throw **Electro-Flares** (`8` tiles ahead) so your snipers can shoot aliens from outside alien night-vision range!
+- **Capture Live Alien Leaders & Commanders with Stun Rods / Small Launchers:** Researching a live **Alien Navigator** unlocks the **Hyper-Wave Decoder** (reveals exact alien race, ship type, and mission before interception!), and a live **Commander** unlocks **Cydonia**.
+- **Fire Soldiers with Low Psi Strength (`< 45`) Later in the Game:** Once Ethereals and Sectoid Leaders appear with Mind Control, soldiers with low Psi Strength become liabilities—keep only high-Psi troops (`70+`) on your main Skyranger squad.
+- **Send 2 Interceptors Against Large/Battleship UFOs:** Launch two Avalanche-armed Interceptors together (1 on Standoff, 1 on Aggressive) to shoot down Terror Ships and Battleships without losing craft.
+- **Equip Motion Scanners & Medi-Kits:** One scout carrying a **Motion Scanner** detects aliens hiding behind closed doors and walls before you breach.

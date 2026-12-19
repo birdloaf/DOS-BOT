@@ -1,0 +1,12 @@
+- Master **6-Degrees-of-Freedom (6DoF) trichording**: move forward while simultaneously sliding vertically and laterally (`Forward + Slide Up + Slide Left`) to fly up to `1.7x` faster and dodge homing missiles!
+- Always **pop around corners** using lateral slide (`Slide Left/Right`) rather than flying nose-first into rooms—fire a burst and slide back into cover before robots lock on.
+- Destroy **Robot Generators (Matcens)** by firing **Smart Missiles** or **Fusion Cannon** blasts into the chamber as soon as the purple glow begins.
+- Use **Flare (`F` key)** in dark shafts and maintenance tunnels to spot hidden wall switches and secret doors without wasting laser energy.
+- **Laser Weapons** scale from Level 1 to Level 4—upgrading to **Quad Lasers + Laser Level 4** gives high sustained DPS with minimal energy drain.
+- Save **Vulcan Cannon** ammo for fast-moving **Class 1 Drones** and **Medium Lifters** when your energy bank drops low.
+- Always check the **Automap (`Tab`)** and rotate it in 3D—secret doors look like solid walls in flight, but appear clearly as hollow rooms on the 3D wireframe map!
+- Before destroying the **Main Reactor**, locate the **Exit Tunnel** first and clear all robots along the escape route—you only have 30–45 seconds once the countdown starts!
+- Rescue **Hostages** tucked behind secret doors before leaving each mine for substantial end-of-level point bonuses.
+- Against **Homing Missiles**, execute a sharp 90-degree turn around a corner or pillar right before impact so the missile slams into the wall.
+- Use **Proximity Bombs** (`B` key) while retreating down narrow tunnels to destroy pursuing robots automatically.
+- Watch out for **Cloaked Robots**: listen for their mechanical hum and fire spread-shot blasts toward shimmering distortion ripples.

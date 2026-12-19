@@ -1,0 +1,10 @@
+- **Keep Your Hospital Warm (`Radiators`):** Check the Temperature Overlay (`F3` / Map)—cold rooms make patients and staff miserable and cause staff to demand raises or quit! Place Radiators in every corridor and room.
+- **Train Junior Doctors Immediately:** Build a **Training Room** as soon as unlocked and assign a **Consultant** to teach **Junior Doctors**—trained Doctors gain **Surgeon, Psychiatrist, and Researcher** specializations at a fraction of a Consultant's salary!
+- **Place Benches, Drink Machines, & Bins Smartly:** Put **2–3 Benches** outside every GP's Office, and place **Drinks Machines + Trash Bins** nearby—well-hydrated patients wait twice as long without storming out!
+- **Build 2–3 GP's Offices Early:** Every single patient visits a GP's Office first (and often returns after diagnosis); having at least 3 GP's Offices eliminates the #1 bottleneck in every level.
+- **Place Fire Extinguishers Inside High-Tech Diagnosis & Clinic Rooms:** Machines like the **Scanner, X-Ray, and Inflator Machine** wear out and explode if not maintained—keep a Fire Extinguisher in every machine room and hire **2–3 Handymen**!
+- **Adjust Diagnosis Threshold (`Policy Menu`):** Lower the **"Send to Treatment" threshold from `90%` to `75%`–`80%`**—patients get cured faster with fewer unnecessary diagnosis loops, boosting throughput and cure rates!
+- **Never Over-Hire Staff:** Check the Staff List monthly and fire idle Receptionists or low-morale Doctors who sit around draining payroll.
+- **Handle Epidemics Quietly (or Pay the Fine):** If a **Contagious Epidemic** breaks out, immediately vaccinate every infected patient (`green icon`) before the Health Inspector arrives to avoid heavy fines and reputation hits!
+- **Emergency Patients = Big Reputation & Cash:** Always accept **Emergencies** if you have the matching clinic room (e.g., *Slack Tongue Clinic* or *Operating Theatre*)—curing all emergency patients within the timer yields huge cash bonuses.
+- **Place Plants Near Doors & High-Traffic Hallways:** Handymen water plants automatically, and greenery keeps room/corridor attractiveness high.

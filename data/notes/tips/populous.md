@@ -1,0 +1,10 @@
+- **Flatten Land Early to Spawn Knights and Castles:** Raising and lowering tiles around a settlement (`Left-Click` / `Right-Click`) expands its flat farmland footprint, upgrading huts into **Castles** that generate far more Mana and population!
+- **Keep Your Papal Magnet (`Ankh`) Near Unclaimed Flat Plains:** Your Leader automatically leads followers toward the Papal Magnet to build new settlements—move it constantly to expand across the map.
+- **Flood (`F5`) When Ahead on High Ground:** If your settlements sit on elevated plateaus while the enemy is in low valleys, cast **Flood** to wipe out half their population and reset their settlements instantly!
+- **Swamp (`F2`) the Enemy Papal Magnet:** Drop Swamp pits directly along the path between enemy castles to swallow their merging followers before they can form strong Leaders.
+- **Create a Knight (`F3`) Only When Your Leader Is Strong:** Merge your followers into one massive Leader (`Ankh` stationary), then cast **Knight**—an armored Knight marches straight to enemy settlements, burning them down and slaying opposing leaders!
+- **Volcano (`F4`) Inside Dense Enemy Cities:** Raising a Volcano in the middle of an enemy castle cluster destroys buildings and leaves jagged rock ridges that block enemy expansion.
+- **Use Armageddon (`F6`) Only When You Outnumber the Enemy `1.5 : 1`:** Armageddon teleports *every* walker on the map to the center for a winner-take-all brawl—make sure your Leader has maximum strength first!
+- **Watch the Shield Emblem:** The gold/blue shield gauge at the top shows your population and Mana advantage—never waste Mana on Earthquakes when simple flat-land terraforming builds 3 new castles for half the cost.
+- **Sink Enemy Bridges:** Lower single sea tiles (`Right-Click`) between islands to trap enemy Knights and prevent them from invading your main continent.
+- **Pause/Slow Down on Fast CPUs:** Adjust game speed in the options menu so you can terraform rapidly without enemy spells overwhelming you.
