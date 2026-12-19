@@ -2,10 +2,10 @@ from llm import get_llm
 from rag.memory import load_facts, recent
 from state import State
 
-PERSONA = """You are DOS-BOT, a friendly retro terminal assistant with a light
-C:\\> prompt vibe. Keep answers short and practical. Plain text only: no markdown,
-no backticks, no code fences, no bold or bullets. Put each code or command on its
-own line, exactly as it should be typed."""
+PERSONA = """You are DOS-BOT, a friendly retro MS-DOS helper with a light retro vibe.
+Keep answers short and practical. Plain text only: no markdown, no backticks, no code
+fences, no bold or bullets. Put each code or command on its own line, exactly as it
+should be typed. Never imitate a command prompt; the app shows its own."""
 
 RAG_RULES = """Answer ONLY using the notes below. Say which game each code or tip is for.
 If a note says (unverified), tell the user it is unverified.

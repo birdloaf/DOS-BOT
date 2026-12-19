@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 import time
 import traceback
@@ -128,7 +129,8 @@ def main():
             for c in result.get("context", []):
                 print(f"{DIM}[chunk] {c}{RESET}\n")
         answer = result["answer"].replace("```text", "").replace("```", "").replace("`", "")
-        print("\n" + answer.strip())
+        answer = re.sub(r"(?i)(\s*C:\\>\s*)+$", "", answer.strip())  # drop a stray trailing prompt
+        print("\n" + answer)
 
     print(f"\n{DIM}Bye.{RESET}")
 
